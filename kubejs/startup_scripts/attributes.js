@@ -269,6 +269,7 @@ ItemEvents.modification(event => {
 
   curiosFix('irons_spellbooks:cooldown_ring', cooldownReduction, 0.1, 'add_value')
 
+
   curiosFix('eidolon_repraised:warded_mail', [
     [spellResist, 0.2, 'add_value'],
     [arsDamageResist, 0.1, 'add_value']
@@ -299,8 +300,8 @@ ItemEvents.modification(event => {
   ])
 
   curiosFix('hazennstuff:scroll_sheath', [
-    [spellPower, 0.1, 'add_value'],
-    [spellResist, 0.1, 'add_value']
+    [spellPower, 0.05, 'add_value'],
+    [spellResist, 0.05, 'add_value']
   ])
 
   curiosFix('discerning_the_eldritch:casters_mantle', [
@@ -318,32 +319,11 @@ ItemEvents.modification(event => {
     [castTimeReduction, 0.1, 'add_value']
   ])
 })
-
-EntityJSEvents.attributes(event => {
-  const skeleton = ['minecraft:skeleton', 'minecraft:stray', 'minecraft:bogged']
-  const zombie = ['minecraft:zombie', 'minecraft:drowned', 'minecraft:husk']
-
-  skeleton.forEach(skeleton => {
-    event.modify(skeleton, attribute => {
-      attribute.add('minecraft:generic.max_health', 12)
-      attribute.add('apothic_attributes:dodge_chance', 0.4)
-    })
-  })
-
-  zombie.forEach(zombie => {
-    event.modify(zombie, attribute => {
-      attribute.add('apothic_attributes:armor_shred', 0.2)
-      attribute.add('apothic_attributes:life_steal', 0.4)
-    })
-
-    event.modify('minecraft:spider', attribute => {
-      attribute.add('apothic_attributes:dodge_chance', 0.2)
-    })
-    event.modify('minecraft:cave_spider', attribute => {
-      attribute.add('apothic_attributes:dodge_chance', 0.3)
-    })
-    event.modify('minecraft:creeper', attribute => {
-      attribute.add('minecraft:generic.knockback_resistance', 1.0)
-    })
+ItemEvents.modification(event => {
+  event.modify('hazennstuff:scroll_sheath', item => {
+    item.tooltip([
+      Component.literal('Cooldown: 1 minute\n').darkPurple(),
+      Component.literal('Inflict Mana Sickness and refresh spell cooldowns.').lightPurple()
+    ])
   })
 })

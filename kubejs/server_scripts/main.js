@@ -23,7 +23,6 @@ let bannedItems = [
   "ars_nouveau:glyph_explosion",
   "mekanism:module_gravitational_modulating_unit",
   "occultism:trinity_gem",
-  "starbunclemania:fluid_sourcelink",
   "industrialforegoing:infinity_backpack",
   "industrialforegoing:infinity_nuke",
   "industrialforegoing:mechanical_dirt",
@@ -783,31 +782,6 @@ ServerEvents.recipes(event => {
   event.smithing('dimdungeons:item_blank_theme_key[dimdungeons:dungeon_key_data={key_activated:false,built:false,dest_x:-1L,dest_z:-1L,name_type:0,name_part_1:0,name_part_2:0,theme:5,dungeon_type:"BASIC"}]', 'minecraft:ender_eye', 'minecraft:trial_key', 'mekanism:advanced_control_circuit')
 })
 
-// Cooldowns
-let teleporters = [
-  'mekanism:portable_teleporter',
-  'ars_nouveau:warp_scroll',
-  'ars_nouveau:stable_warp_scroll'
-]
-ItemEvents.rightClicked(teleporters, event => {
-  const { player, server, item } = event
-  server.scheduleInTicks(1, callback => {
-    player.addItemCooldown(item, 600)
-  })
-})
-let portal = [
-  'ars_nouveau:portal',
-  'irons_spellbooks:portal_frame',
-  'mekanism:teleporter'
-]
-PlayerEvents.tick(event => {
-  const player = event.player
-  const level = player.level
-  const pos = player.blockPosition()
-  const currentBlock = level.getBlock(pos).id
-  const blockBelow = level.getBlock(pos.below()).id
-  if (!portal.includes(currentBlock) && !portal.includes(blockBelow)) return
-})
 ServerEvents.tags("entity_type", (event) => {
   event.add("industrialforegoing:mob_duplicator_blacklist", ["minecraft:warden", "@cataclysm", /iceandfire:.*dragon/, "@irons_spellbooks", '#c:bosses'])
   event.add("industrialforegoing:mob_imprisonment_tool_blacklist", ["minecraft:wither", "minecraft:warden", "@cataclysm", /iceandfire:.*dragon/, "@irons_spellbooks", '#c:bosses'])
@@ -912,101 +886,8 @@ EntityJSEvents.biomeSpawns(event => {
   event.removeSpawn('irons_spellbooks:necromancer', ['#minecraft:is_overworld'])
 })
 const LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
-const EntityJoinLevelEvent = Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent')
-const LivingEntity = Java.loadClass('net.minecraft.world.entity.LivingEntity')
-const PlayerCurio = Java.loadClass('net.minecraft.world.entity.player.Player')
-const BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-const Registries = Java.loadClass('net.minecraft.core.registries.Registries')
-const ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
-const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const LivingDamagePre = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre')
 
-
-NativeEvents.onEvent(EntityJoinLevelEvent, event => {
-  if (event.getLevel().isClientSide()) return
-  const entity = event.getEntity()
-  if (!(entity instanceof LivingEntity)) return
-  const attribute = entity.getAttribute('ars_nouveau:sauce.perk.spell_resistance')
-  if (attribute == null) return
-  const entityType = BuiltInRegistries.ENTITY_TYPE.get(ResourceLocation.parse(entity.getType().toString()))
-  const entityHolder = BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(entityType)
-  const boss = BuiltInRegistries.ENTITY_TYPE.getTag(bossTag).get().contains(entityHolder)
-
-  if (boss) {
-    attribute.setBaseValue(0.6)
-  } else if (entity instanceof PlayerCurio) {
-    attribute.setBaseValue(0.5)
-  } else {
-    attribute.setBaseValue(0.2)
-  }
-})
-
-var LivingDamagePre = Java.loadClass(
-  'net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre'
-)
-const ONESHOT_AMOUNT = 0.9
-const ONESHOT_BLACKLIST = [
-  'createbigcannons:big_cannon_projectile',
-  'createbigcannons:cannon_projectile',
-  'create:potato_cannon',
-  'irons_spellbooks:heartstop',
-  'gametechbcs_spellbooks:lingering_strain',
-  'minecraft:generic_kill',
-  'immersiveengineering:railgun',
-  'irons_artifice:bullet'
-]
-NativeEvents.onEvent(LivingDamagePre, event => {
-  let player = event.entity
-  if (!player || !player.isPlayer()) return
-  let server = player.level.getServer()
-  let damage = event.getNewDamage()
-  let source = event.getSource()
-  let damageTypeKey = source.typeHolder().unwrapKey()
-  if (damageTypeKey.isEmpty()) return
-  let damageTypeId = damageTypeKey.get().location().toString()
-  if (ONESHOT_BLACKLIST.includes(damageTypeId)) return
-  let maxHealth = player.getMaxHealth()
-  let currentHealth = player.getHealth()
-  const now = Date.now(), data = player.persistentData
-  if (now < data.getLong('osp_cooldown')) return
-  if (currentHealth < maxHealth * ONESHOT_AMOUNT) return
-  if (maxHealth * ONESHOT_AMOUNT < damage) {
-    event.setNewDamage(0)
-    player.setHealth(maxHealth * 0.1)
-    player.potionEffects.add('kubejs:grace', 1 * 20, 0)
-    server.runCommandSilent(`execute positioned ${player.x} ${player.y} ${player.z} run playsound minecraft:block.respawn_anchor.set_spawn player @a[distance=..12] ~ ~ ~ 2 1`)
-    server.runCommandSilent(`execute positioned ${player.x} ${player.y} ${player.z} run particle minecraft:cherry_leaves ~ ~2 ~ 1.5 1.5 1.5 0 25 normal`)
-    server.runCommandSilent(`execute positioned ${player.x} ${player.y} ${player.z} run particle minecraft:totem_of_undying ~ ~2 ~ 1.5 1.5 1.5 0 25 normal`)
-    data.putLong('osp_cooldown', now + 10000)
-  }
-})
-PlayerEvents.respawned(event => {
-  const player = event.player
-  const data = player.persistentData
-  if (data.getLong('osp_cooldown') > 0) {
-    data.putLong('osp_cooldown', 0)
-  }
-})
-const TagKey = Java.loadClass('net.minecraft.tags.TagKey')
-const bossTag = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.parse('c:bosses'))
-
-NativeEvents.onEvent(LivingDamagePre, event => {
-  let entity = event.getEntity()
-  let server = entity.level.getServer()
-  const entityType = BuiltInRegistries.ENTITY_TYPE.get(ResourceLocation.parse(entity.getType().toString()))
-  const entityHolder = BuiltInRegistries.ENTITY_TYPE.wrapAsHolder(entityType)
-  if (!BuiltInRegistries.ENTITY_TYPE.getTag(bossTag).get().contains(entityHolder)) return
-  const damage = event.getNewDamage()
-  const maxHP = entity.getMaxHealth()
-  let source = event.getSource()
-  let damageTypeKey = source.typeHolder().unwrapKey()
-  if (damageTypeKey.isEmpty()) return
-  let damageTypeId = damageTypeKey.get().location().toString()
-  if (ONESHOT_BLACKLIST.includes(damageTypeId)) return
-  if (damage > maxHP * 0.1) {
-    event.setNewDamage(maxHP * 0.1)
-    server.runCommandSilent(`execute positioned ${entity.x} ${entity.y} ${entity.z} run playsound irons_spellbooks:entity.fiery_dagger.parry hostile @a[distance=..12] ~ ~ ~ 2 1`)
-  }
-})
 // Shared by the Tyros spawn and damage handlers.
 const TYROS_FLAMEBEARERS = ['hazennstuff:pyromus', 'hazennstuff:aptos']
 

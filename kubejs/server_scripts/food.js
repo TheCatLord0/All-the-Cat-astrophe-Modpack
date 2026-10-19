@@ -56,3 +56,6 @@ ServerEvents.recipes(event => {
         ]
     )
 })
+ServerEvents.tags('item', event => {
+    event.add('cat-astrophe:myconoid_foods_basic', ['#c:mushrooms', '#malum:gross_foods', 'eidolon_repraised:zombie_heart'])
+})

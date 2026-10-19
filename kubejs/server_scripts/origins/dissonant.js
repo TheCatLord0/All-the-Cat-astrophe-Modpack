@@ -7,7 +7,7 @@ var DISSONANT_OWNER_REGISTRY_KEY = 'dissonant_owned_targets_v1'
 var DISSONANT_REGISTRY_BOOTSTRAPPED = false
 
 var DISSONANT_STRENGTH_MODIFIERS = [
-    { attr: 'minecraft:generic.attack_damage', id: 'dissonant:owned_target_damage', perTarget: 0.05, op: 'add_multiplied_base' },
+    { attr: 'minecraft:generic.attack_damage', id: 'dissonant:owned_target_damage', perTarget: 0.025 , op: 'add_multiplied_base' },
     { attr: 'minecraft:generic.movement_speed', id: 'dissonant:owned_target_speed', perTarget: 0.05, op: 'add_multiplied_base' },
     { attr: 'minecraft:generic.max_health', id: 'dissonant:owned_target_health', perTarget: 2.0, op: 'add_value' },
     { attr: 'irons_spellbooks:spell_power', id: 'dissonant:owned_target_spell_power', perTarget: 0.05, op: 'add_multiplied_base' }
@@ -136,7 +136,7 @@ var DISSONANT_CONTRACTS = [
         id: 'soul',
         short: 'Contracted',
         name: 'Material Contract',
-        desc: 'This contract is a so called equal exchange, the Dissonant gives you an item in exchange for your soul.',
+        desc: 'This contract is a so called equal exchange, the Dissonant gives you an item in exchange for your soul.' + WARNING_TEXT,
         attrs: [],
         fx: [],
         color: 'red'
@@ -638,8 +638,7 @@ function dissonantActionBlind(dissonant, target) {
     server.runCommandSilent('effect give ' + target.username + ' minecraft:blindness 30 9 true')
 }
 function dissonantActionHeal(dissonant, target) {
-    var server = dissonant.level.getServer()
-    server.setHealth(target, target.maxHealth)
+    target.setHealth(target.getMaxHealth())
 }
 function dissonantActionFight(dissonant, target) {
     var server = dissonant.level.getServer()
@@ -805,7 +804,7 @@ function dissonantActionLook(dissonant, target, args) {
 }
 
 var DISSONANT_CHAT_ACTIONS = {
-    explode: { hidden: false, args: 0, cooldownMs: 600000, execute: dissonantActionExplode },
+    explode: { hidden: false, args: 0, cooldownMs: 3.6e+6, execute: dissonantActionExplode },
     kneel: { hidden: true, args: 0, execute: dissonantActionKneel },
     rise: { hidden: true, args: 0, execute: dissonantActionRise },
     fall: { hidden: true, args: 0, execute: dissonantActionFall },
@@ -1436,7 +1435,7 @@ EntityEvents.afterHurt(function (event) {
     srv.runCommandSilent('attribute ' + player.username + ' minecraft:generic.max_health modifier add dissonant:revenant_drain -' + newDrain + ' add_value')
 
     player.setHealth(player.maxHealth)
-    srv.runCommandSilent('effect give ' + player.username + ' kubejs:grace 30 0 true')
+    srv.runCommandSilent('effect give ' + player.username + ' cat_tweaks:grace 30 0 true')
 
     try {
         var JABlockPos = Java.loadClass('net.minecraft.core.BlockPos')

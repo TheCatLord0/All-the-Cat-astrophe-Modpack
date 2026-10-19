@@ -1,8 +1,8 @@
 {
   "type": "neoorigins:edible_item",
   "tags": ["cat-astrophe:myconoid_foods_stew"],
-  "nutrition": 6,
-  "saturation": 0.6,
+  "nutrition": 12,
+  "saturation": 0.7,
   "always_edible": true,
   "hidden": true
 }

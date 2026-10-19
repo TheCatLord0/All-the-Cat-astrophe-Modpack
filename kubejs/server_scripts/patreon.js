@@ -6,7 +6,10 @@ const EARTHSHAKER_POWER = 9
 // Blue Reverbiation
 const REVERB_TIME = 120
 const REVERB_POWER = 1
-
+// Classes
+const ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
+const Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 // Actual code
 ServerEvents.tags('item', event => {
   event.add('thecatlord:dragonsteel', 'iceandfire:dragonsteel_fire_ingot')

@@ -12,7 +12,7 @@ const FIRST_BLADE_DRAWBACK = 0.33
 const STOMPEEZ_ITEM = 'kubejs:stompeez'
 const STOMPEEZ_BOOST = 1.2
 const STOMPEEZ_GROUND_BOOST = 6.0
-const STOMPEEZ_GLIDING_BOOST = 0.4
+const STOMPEEZ_GLIDING_BOOST = 0.8
 const STOMPEEZ_VERTICAL_MULTIPLIER = 0.1
 const STOMPEEZ_MAX_SPEED = 4.0
 const STOMPEEZ_RECHARGE = 40
@@ -313,9 +313,10 @@ EntityEvents.beforeHurt(event => {
     NetworkEvents.dataReceived('stompeez_dash', event => {
         var player = event.player
         if (!player || !hasEquippedCurio(player, STOMPEEZ_ITEM)) return
+        var jumping = player.getData('minecraft:jumping')
         var gliding = player.isFallFlying()
-        var grounded = player.onGround() && !gliding
-        var boost = grounded ? STOMPEEZ_GROUND_BOOST : STOMPEEZ_BOOST
+        var grounded = player.onGround() && !gliding && !jumping
+        var boost = grounded ? STOMPEEZ_GROUND_BOOST : gliding ? STOMPEEZ_GLIDING_BOOST : STOMPEEZ_BOOST
         var data = player.persistentData
         var charge
         if (data.getInt(CHARGE_1) <= 0) {

@@ -1,7 +1,7 @@
 {
   "type": "neoorigins:attribute_modifier",
   "attribute": "minecraft:generic.armor",
-  "amount": -10.0,
+  "amount": -5.0,
   "operation": "add_value",
   "name": "Soft Flesh",
   "description": "Your body didn't develop correctly causing attacks to hurt more."

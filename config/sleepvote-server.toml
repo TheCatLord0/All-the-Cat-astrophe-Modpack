@@ -1,0 +1,16 @@
+[sleep]
+	# Default: 50
+	# Range: 1 ~ 100
+	sleepingPercentage = 50
+	ignoreAfkPlayers = true
+	ignoreSpectators = true
+	showSleepStatus = true
+
+[afk]
+	# Default: 3
+	# Range: 1 ~ 1440
+	afkTimeoutMinutes = 3
+	showAfkNotification = true
+	playAfkSound = true
+	showReturnFromAfkNotification = true
+	playReturnFromAfkSound = true

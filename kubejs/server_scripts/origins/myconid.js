@@ -1,10 +1,10 @@
 
 const NETWORK_CAP = 20
 
-const SPREAD_INTERVAL = 2400
+const SPREAD_INTERVAL = 60 * 20
 const SPREAD_RANGE = 5
-const FREEZE_INTERVAL = 40
-const SOUND_INTERVAL = 200
+const FREEZE_INTERVAL = 2 * 20
+const SOUND_INTERVAL = 10 * 20
 const FUNGAL_SOUND = 'minecraft:block.fungus.break'
 
 var FUNGAL_SOUNDS = [

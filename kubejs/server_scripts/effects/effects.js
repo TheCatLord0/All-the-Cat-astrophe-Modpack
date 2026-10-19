@@ -1,11 +1,12 @@
 const NO_REMOVAL = [
-    'cataclysm:ghost_form',
-    'cataclysm:ghost_sickness',
-    'malum:wyrd_exhaustion'
+  'cataclysm:ghost_form',
+  'cataclysm:ghost_sickness',
+  'malum:wyrd_exhaustion'
 ]
 const DISABLED_EFFECTS = [
-    'spectrum:fatal_slumber',
-    'ars_nouveau:flight'
+  'spectrum:fatal_slumber',
+  'ars_nouveau:flight',
+  'apothic_attributes:flight'
 ]
 const MOB_EFFECT_IMMUNITY_RULES = [
   {
@@ -67,19 +68,19 @@ NativeEvents.onEvent($MobEffectApplicable, event => {
   event.setResult($MobEffectApplicableResult.DO_NOT_APPLY)
 })
 NativeEvents.onEvent($MobEffectApplicable, event => {
-    const entity = event.getEntity()
-    const effect = event.getEffectInstance()
-    if (!entity || !effect) return
-    const entityId = String(entity.type)
-    const entityType = entity.getEntityType()
-    const isImmune = MOB_EFFECT_IMMUNITY_RULES.some(rule => {
-        const matchesMob = rule.mobs.some(mob => {
-            if (mob.startsWith('#')) return entityType.hasTag(mob.slice(1))
-            return mob === entityId
-        })
-        if (!matchesMob) return false
-        return rule.effects.includes('*') ||
-            rule.effects.some(effectId => effect.is(effectId))
+  const entity = event.getEntity()
+  const effect = event.getEffectInstance()
+  if (!entity || !effect) return
+  const entityId = String(entity.type)
+  const entityType = entity.getEntityType()
+  const isImmune = MOB_EFFECT_IMMUNITY_RULES.some(rule => {
+    const matchesMob = rule.mobs.some(mob => {
+      if (mob.startsWith('#')) return entityType.hasTag(mob.slice(1))
+      return mob === entityId
     })
-    if (isImmune) event.setResult($MobEffectApplicableResult.DO_NOT_APPLY)
+    if (!matchesMob) return false
+    return rule.effects.includes('*') ||
+      rule.effects.some(effectId => effect.is(effectId))
+  })
+  if (isImmune) event.setResult($MobEffectApplicableResult.DO_NOT_APPLY)
 })

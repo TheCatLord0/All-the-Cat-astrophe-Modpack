@@ -93,6 +93,50 @@ var SCROLL_EFFECT_CLASSES = [
     { cls: 'alexthw.ars_elemental.common.glyphs.EffectGeyser', names: ['Gushing', 'Torrential'] }
 ]
 
+function applyAttributes(player) {
+    player.setAttributeBaseValue('irons_spellbooks:max_mana', 200)
+    player.setAttributeBaseValue('irons_spellbooks:mana_regen', 1.25)
+    player.setAttributeBaseValue('ars_nouveau:ars_nouveau.perk.max_mana', 200)
+    player.setAttributeBaseValue('ars_nouveau:ars_nouveau.perk.spell_damage', 3)
+}
+function removeAttributes(player) {
+    player.setAttributeBaseValue('irons_spellbooks:max_mana', 100)
+    player.setAttributeBaseValue('irons_spellbooks:mana_regen', 1)
+    player.setAttributeBaseValue('ars_nouveau:ars_nouveau.perk.max_mana', 0)
+    player.setAttributeBaseValue('ars_nouveau:ars_nouveau.perk.spell_damage', 0)
+    var resetToOne = [
+        'irons_spellbooks:nature_spell_power',
+        'irons_spellbooks:ice_spell_power',
+        'aces_spell_utils:hydro_spell_power',
+        'irons_spellbooks:fire_spell_power',
+        'irons_spellbooks:holy_spell_power',
+        'irons_spellbooks:evocation_spell_power',
+        'irons_spellbooks:lightning_spell_power',
+        'irons_spellbooks:blood_spell_power',
+        'irons_spellbooks:eldritch_spell_power',
+        'irons_spellbooks:summon_damage',
+        'irons_spellbooks:ender_spell_power',
+        'ess_requiem:summon_health'
+    ]
+
+    resetToOne.forEach(function (attribute) {
+        player.setAttributeBaseValue(attribute, 1)
+    })
+
+    var resetToZero = [
+        'ars_nouveau:sauce.perk.earth_power',
+        'ars_nouveau:sauce.perk.water_power',
+        'ars_nouveau:sauce.perk.fire_power',
+        'ars_nouveau:sauce.perk.air_power',
+        'ars_nouveau:sauce.perk.necromancy_power',
+        'ars_nouveau:sauce.perk.abjuration_power'
+    ]
+
+    resetToZero.forEach(function (attribute) {
+        player.setAttributeBaseValue(attribute, 0)
+    })
+}
+
 
 function getPlayerSource(player) {
     if (!player.persistentData.contains('resonant_source')) return SOURCE_MAX
@@ -186,6 +230,7 @@ NeoOriginsEvents.originChosen(function (event) {
     var player = event.getPlayer()
     player.persistentData.putInt('resonant_is_owner', 1)
     player.tags.add('resonant_owner')
+    applyAttributes(player)
     player.tags.remove('resonant_lost_pending')
     try { player.getFoodData().setSaturation(0) } catch (e) { }
     createSourceBossbar(player)
@@ -200,6 +245,7 @@ PlayerEvents.loggedIn(function (event) {
     var player = event.player
     if (player.persistentData.getInt('resonant_is_owner') !== 1) return
     player.tags.add('resonant_owner')
+    applyAttributes(player)
     player.tags.remove('resonant_lost_pending')
     try { player.getFoodData().setSaturation(0) } catch (e) { }
     createSourceBossbar(player)
@@ -207,8 +253,11 @@ PlayerEvents.loggedIn(function (event) {
 
 PlayerEvents.loggedOut(function (event) {
     var player = event.player
-    if (player.tags.contains('resonant_owner')) removeSourceBossbar(player)
+    if (player.persistentData.getInt('resonant_is_owner') !== 1) return
+
+    removeSourceBossbar(player)
     player.tags.remove('resonant_owner')
+    removeAttributes(player)
 })
 
 PlayerEvents.tick(function (event) {
@@ -220,8 +269,86 @@ PlayerEvents.tick(function (event) {
         player.tags.remove('resonant_lost_pending')
         player.tags.remove('resonant_owner')
         player.tags.remove('resonant_starved')
+        removeAttributes(player)
         return
     }
+    var hasEarthFocus =
+        hasEquippedCurio(player, 'ars_elemental:earth_focus') ||
+        hasEquippedCurio(player, 'ars_elemental:lesser_earth_focus')
+    if (player.tags.contains('resonant_owner') && hasEarthFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:nature_spell_power', 1.15)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.earth_power', 2)
+    }
+    if (player.tags.contains('resonant_owner') && !hasEarthFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:nature_spell_power', 1)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.earth_power', 0)
+    }
+    var hasWaterFocus =
+        hasEquippedCurio(player, 'ars_elemental:water_focus') ||
+        hasEquippedCurio(player, 'ars_elemental:lesser_water_focus')
+    if (player.tags.contains('resonant_owner') && hasWaterFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:ice_spell_power', 1.15)
+        player.setAttributeBaseValue('aces_spell_utils:hydro_spell_power', 1.15)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.water_power', 2)
+    }
+    if (player.tags.contains('resonant_owner') && !hasWaterFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:ice_spell_power', 1)
+        player.setAttributeBaseValue('aces_spell_utils:hydro_spell_power', 1)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.water_power', 0)
+    }
+    var hasFireFocus =
+        hasEquippedCurio(player, 'ars_elemental:fire_focus') ||
+        hasEquippedCurio(player, 'ars_elemental:lesser_fire_focus')
+    if (player.tags.contains('resonant_owner') && hasFireFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:fire_spell_power', 1.15)
+        player.setAttributeBaseValue('irons_spellbooks:holy_spell_power', 1.15)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.fire_power', 2)
+    }
+    if (player.tags.contains('resonant_owner') && !hasFireFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:fire_spell_power', 1)
+        player.setAttributeBaseValue('irons_spellbooks:holy_spell_power', 1)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.fire_power', 0)
+    }
+    var hasAirFocus =
+        hasEquippedCurio(player, 'ars_elemental:air_focus') ||
+        hasEquippedCurio(player, 'ars_elemental:lesser_air_focus')
+    if (player.tags.contains('resonant_owner') && hasAirFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:evocation_spell_power', 1.15)
+        player.setAttributeBaseValue('irons_spellbooks:lightning_spell_power', 1.15)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.air_power', 2)
+    }
+    if (player.tags.contains('resonant_owner') && !hasAirFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:evocation_spell_power', 1)
+        player.setAttributeBaseValue('irons_spellbooks:lightning_spell_power', 1)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.air_power', 0)
+    }
+    var hasNecroFocus =
+        hasEquippedCurio(player, 'ars_elemental:necrotic_focus')
+    if (player.tags.contains('resonant_owner') && hasNecroFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:blood_spell_power', 1.15)
+        player.setAttributeBaseValue('irons_spellbooks:eldritch_spell_power', 1.15)
+        player.setAttributeBaseValue('irons_spellbooks:summon_damage', 1.15)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.necromancy_power', 2)
+    }
+    if (player.tags.contains('resonant_owner') && !hasNecroFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:blood_spell_power', 1)
+        player.setAttributeBaseValue('irons_spellbooks:eldritch_spell_power', 1)
+        player.setAttributeBaseValue('irons_spellbooks:summon_damage', 1)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.necromancy_power', 0)
+    }
+    var hasSummonFocus =
+        hasEquippedCurio(player, 'ars_nouveau:summon_focus')
+    if (player.tags.contains('resonant_owner') && hasSummonFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:ender_spell_power', 1.15)
+        player.setAttributeBaseValue('ess_requiem:summon_health', 1.5)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.abjuration_power', 2)
+    }
+    if (player.tags.contains('resonant_owner') && !hasSummonFocus) {
+        player.setAttributeBaseValue('irons_spellbooks:ender_spell_power', 1)
+        player.setAttributeBaseValue('ess_requiem:summon_health', 1)
+        player.setAttributeBaseValue('ars_nouveau:sauce.perk.abjuration_power', 0)
+    }
+
 
     if (!player.tags.contains('resonant_owner')) return
     if (player.isCreative()) return
@@ -255,7 +382,7 @@ PlayerEvents.tick(function (event) {
     }
 
     if (player.level.time % SOURCE_INTERVAL !== 0) return
-    if (player.getEffect('kubejs:grace')) return
+    if (player.getEffect('cat_tweaks:grace')) return
 
     var wasStarved = player.tags.contains('resonant_starved')
     var source = getPlayerSource(player)

@@ -1,0 +1,1037 @@
+{
+  "_help": "Replace the 'override' value for each spell with the words you want to say in your language. Empty override = use the English default. Vosk only recognises words from the loaded model's lexicon — to use non-English phrases, install a same-language Vosk model from alphacephei.com/vosk/models and point voicespells-client.toml's modelPath at it. New spells installed later are appended automatically; your existing overrides are preserved.",
+  "spells": {
+    "discerning_the_eldritch:silence": {
+      "default": "silence",
+      "override": ""
+    },
+    "discerning_the_eldritch:conjure_forsaken_aid": {
+      "default": "conjure forsaken aid",
+      "override": ""
+    },
+    "discerning_the_eldritch:esoteric_edge": {
+      "default": "esoteric edge",
+      "override": ""
+    },
+    "discerning_the_eldritch:conjure_gaoler": {
+      "default": "conjure gaoler",
+      "override": ""
+    },
+    "discerning_the_eldritch:otherworldly_presence": {
+      "default": "otherworldly presence",
+      "override": ""
+    },
+    "discerning_the_eldritch:mend_flesh": {
+      "default": "mend flesh",
+      "override": ""
+    },
+    "discerning_the_eldritch:rift_walker": {
+      "default": "rift walker",
+      "override": ""
+    },
+    "discerning_the_eldritch:abracadabra": {
+      "default": "abracadabra",
+      "override": ""
+    },
+    "discerning_the_eldritch:esoteric_strike": {
+      "default": "esoteric strike",
+      "override": ""
+    },
+    "discerning_the_eldritch:vein_ripper": {
+      "default": "vein ripper",
+      "override": ""
+    },
+    "discerning_the_eldritch:boogie_woogie": {
+      "default": "boogie woogie",
+      "override": ""
+    },
+    "discerning_the_eldritch:guardians_gaze": {
+      "default": "guardians gaze",
+      "override": ""
+    },
+    "discerning_the_eldritch:soul_slice": {
+      "default": "soul slice",
+      "override": ""
+    },
+    "discerning_the_eldritch:soul_set_ablaze": {
+      "default": "soul set ablaze",
+      "override": ""
+    },
+    "discerning_the_eldritch:exorcism": {
+      "default": "exorcism",
+      "override": ""
+    },
+    "discerning_the_eldritch:glacial_edge": {
+      "default": "glacial edge",
+      "override": ""
+    },
+    "discerning_the_eldritch:crystalline_carver": {
+      "default": "crystalline carver",
+      "override": ""
+    },
+    "discerning_the_eldritch:call_ascended_one": {
+      "default": "call ascended one",
+      "override": ""
+    },
+    "discerning_the_eldritch:blades_of_rancor": {
+      "default": "blades of rancor",
+      "override": ""
+    },
+    "discerning_the_eldritch:zealous_harbinger": {
+      "default": "zealous harbinger",
+      "override": ""
+    },
+    "discerning_the_eldritch:ravenous_revenant": {
+      "default": "ravenous revenant",
+      "override": ""
+    },
+    "discerning_the_eldritch:libras_judgement": {
+      "default": "libras judgement",
+      "override": ""
+    },
+    "firesenderexpansion:arcane_slice": {
+      "default": "arcane slice",
+      "override": ""
+    },
+    "firesenderexpansion:aspect_of_the_shulker": {
+      "default": "aspect of the shulker",
+      "override": ""
+    },
+    "firesenderexpansion:hollow_crystal": {
+      "default": "hollow crystal",
+      "override": ""
+    },
+    "firesenderexpansion:dimensional_adaptation": {
+      "default": "dimensional adaptation",
+      "override": ""
+    },
+    "firesenderexpansion:obsidian_rod": {
+      "default": "obsidian rod",
+      "override": ""
+    },
+    "firesenderexpansion:infinite_void": {
+      "default": "infinite void",
+      "override": ""
+    },
+    "firesenderexpansion:dragons_fury": {
+      "default": "dragons fury",
+      "override": ""
+    },
+    "firesenderexpansion:gate_of_ender": {
+      "default": "gate of ender",
+      "override": ""
+    },
+    "firesenderexpansion:displacement_cage": {
+      "default": "displacement cage",
+      "override": ""
+    },
+    "firesenderexpansion:binary_stars": {
+      "default": "binary stars",
+      "override": ""
+    },
+    "firesenderexpansion:scintillating_stride": {
+      "default": "scintillating stride",
+      "override": ""
+    },
+    "firesenderexpansion:ends_rejuvenation": {
+      "default": "ends rejuvenation",
+      "override": ""
+    },
+    "ess_requiem:pact_of_the_dead": {
+      "default": "pact of the dead",
+      "override": ""
+    },
+    "ess_requiem:rip_and_tear": {
+      "default": "rip and tear",
+      "override": ""
+    },
+    "ess_requiem:strain": {
+      "default": "strain",
+      "override": ""
+    },
+    "ess_requiem:reaper": {
+      "default": "reaper",
+      "override": ""
+    },
+    "ess_requiem:summon_skulls": {
+      "default": "summon skulls",
+      "override": ""
+    },
+    "ess_requiem:wretch": {
+      "default": "wretch",
+      "override": ""
+    },
+    "ess_requiem:boiling_blood": {
+      "default": "boiling blood",
+      "override": ""
+    },
+    "ess_requiem:necrotic_burst": {
+      "default": "necrotic burst",
+      "override": ""
+    },
+    "ess_requiem:maggot_burst": {
+      "default": "maggot burst",
+      "override": ""
+    },
+    "ess_requiem:blood_domain": {
+      "default": "blood domain",
+      "override": ""
+    },
+    "ess_requiem:summon_death_knight": {
+      "default": "summon death knight",
+      "override": ""
+    },
+    "ess_requiem:homunculus_summon": {
+      "default": "homunculus summon",
+      "override": ""
+    },
+    "ess_requiem:decaying_will": {
+      "default": "decaying will",
+      "override": ""
+    },
+    "ess_requiem:corpse_explosion": {
+      "default": "corpse explosion",
+      "override": ""
+    },
+    "ess_requiem:finality_of_decay": {
+      "default": "finality of decay",
+      "override": ""
+    },
+    "ess_requiem:arm_of_decay_insta_raise_strong": {
+      "default": "arm of decay insta raise strong",
+      "override": ""
+    },
+    "ess_requiem:arm_of_decay_insta_raise_weak": {
+      "default": "arm of decay insta raise weak",
+      "override": ""
+    },
+    "ess_requiem:field_of_mourning": {
+      "default": "field of mourning",
+      "override": ""
+    },
+    "ess_requiem:summon_vessel_skeleton": {
+      "default": "summon vessel skeleton",
+      "override": ""
+    },
+    "ess_requiem:ebony_armor": {
+      "default": "ebony armor",
+      "override": ""
+    },
+    "ess_requiem:protection_of_the_fallen": {
+      "default": "protection of the fallen",
+      "override": ""
+    },
+    "ess_requiem:spikes_of_agony": {
+      "default": "spikes of agony",
+      "override": ""
+    },
+    "ess_requiem:tentacle_whip": {
+      "default": "tentacle whip",
+      "override": ""
+    },
+    "ess_requiem:pale_flame": {
+      "default": "pale flame",
+      "override": ""
+    },
+    "ess_requiem:cursed_immortality": {
+      "default": "cursed immortality",
+      "override": ""
+    },
+    "ess_requiem:eternal_battlefield": {
+      "default": "eternal battlefield",
+      "override": ""
+    },
+    "ess_requiem:twilight_assault": {
+      "default": "twilight assault",
+      "override": ""
+    },
+    "ess_requiem:ebony_cataphract": {
+      "default": "ebony cataphract",
+      "override": ""
+    },
+    "ess_requiem:nights_cover": {
+      "default": "nights cover",
+      "override": ""
+    },
+    "ess_requiem:damnation": {
+      "default": "damnation",
+      "override": ""
+    },
+    "ess_requiem:slash": {
+      "default": "slash",
+      "override": ""
+    },
+    "ess_requiem:slam": {
+      "default": "slam",
+      "override": ""
+    },
+    "ess_requiem:quick_slice": {
+      "default": "quick slice",
+      "override": ""
+    },
+    "ess_requiem:uppercut": {
+      "default": "uppercut",
+      "override": ""
+    },
+    "ess_requiem:sword_stance": {
+      "default": "sword stance",
+      "override": ""
+    },
+    "ess_requiem:soulmaster_summon": {
+      "default": "soulmaster summon",
+      "override": ""
+    },
+    "ess_requiem:overwhelming_force": {
+      "default": "overwhelming force",
+      "override": ""
+    },
+    "ess_requiem:hone_edge": {
+      "default": "hone edge",
+      "override": ""
+    },
+    "ess_requiem:undying_dread": {
+      "default": "undying dread",
+      "override": ""
+    },
+    "ess_requiem:dismantle": {
+      "default": "dismantle",
+      "override": ""
+    },
+    "ess_requiem:cleave": {
+      "default": "cleave",
+      "override": ""
+    },
+    "ess_requiem:place_standard": {
+      "default": "place standard",
+      "override": ""
+    },
+    "ess_requiem:bastion_of_light": {
+      "default": "bastion of light",
+      "override": ""
+    },
+    "ess_requiem:overwhelming_light": {
+      "default": "overwhelming light",
+      "override": ""
+    },
+    "ess_requiem:glacial_sculpting": {
+      "default": "glacial sculpting",
+      "override": ""
+    },
+    "ess_requiem:lord_of_the_final_frost": {
+      "default": "lord of the final frost",
+      "override": ""
+    },
+    "ess_requiem:disappearing_act": {
+      "default": "disappearing act",
+      "override": ""
+    },
+    "ess_requiem:adrenaline_rush": {
+      "default": "adrenaline rush",
+      "override": ""
+    },
+    "ess_requiem:switcharoo": {
+      "default": "switcharoo",
+      "override": ""
+    },
+    "ess_requiem:cataphract_tackle": {
+      "default": "cataphract tackle",
+      "override": ""
+    },
+    "ess_requiem:cataphract_slam": {
+      "default": "cataphract slam",
+      "override": ""
+    },
+    "ess_requiem:cataphract_heal": {
+      "default": "cataphract heal",
+      "override": ""
+    },
+    "ess_requiem:gild_summon": {
+      "default": "gild summon",
+      "override": ""
+    },
+    "ess_requiem:slashing_ability": {
+      "default": "slashing ability",
+      "override": ""
+    },
+    "ess_requiem:nightmare": {
+      "default": "nightmare",
+      "override": ""
+    },
+    "ess_requiem:forever_dreaming": {
+      "default": "forever dreaming",
+      "override": ""
+    },
+    "ess_requiem:nightmare_scream": {
+      "default": "nightmare scream",
+      "override": ""
+    },
+    "hazennstuff:endraconic_meteor": {
+      "default": "endraconic meteor",
+      "override": ""
+    },
+    "hazennstuff:violent_regurgitation": {
+      "default": "violent regurgitation",
+      "override": ""
+    },
+    "hazennstuff:bone_bolt": {
+      "default": "bone bolt",
+      "override": ""
+    },
+    "hazennstuff:soul_flaming_strike": {
+      "default": "soul flaming strike",
+      "override": ""
+    },
+    "hazennstuff:soul_flame_bolt": {
+      "default": "soul flame bolt",
+      "override": ""
+    },
+    "hazennstuff:cinderous_step": {
+      "default": "cinderous step",
+      "override": ""
+    },
+    "hazennstuff:scorching_slash": {
+      "default": "scorching slash",
+      "override": ""
+    },
+    "hazennstuff:fiery_dagger": {
+      "default": "fiery dagger",
+      "override": ""
+    },
+    "hazennstuff:ice_arrow": {
+      "default": "ice arrow",
+      "override": ""
+    },
+    "hazennstuff:hailstorm": {
+      "default": "hailstorm",
+      "override": ""
+    },
+    "hazennstuff:energy_burst": {
+      "default": "energy burst",
+      "override": ""
+    },
+    "hazennstuff:ionic_slash": {
+      "default": "ionic slash",
+      "override": ""
+    },
+    "hazennstuff:dazzling_obliteration": {
+      "default": "dazzling obliteration",
+      "override": ""
+    },
+    "hazennstuff:thorn_chakram": {
+      "default": "thorn chakram",
+      "override": ""
+    },
+    "hazennstuff:counterspell_spider_lily": {
+      "default": "counterspell spider lily",
+      "override": ""
+    },
+    "hazennstuff:shard_sword": {
+      "default": "shard sword",
+      "override": ""
+    },
+    "hazennstuff:death_sentence": {
+      "default": "death sentence",
+      "override": ""
+    },
+    "hazennstuff:spectral_axe": {
+      "default": "spectral axe",
+      "override": ""
+    },
+    "hazennstuff:parry": {
+      "default": "parry",
+      "override": ""
+    },
+    "hazennstuff:golden_shower": {
+      "default": "golden shower",
+      "override": ""
+    },
+    "hazennstuff:syringe_barrage": {
+      "default": "syringe barrage",
+      "override": ""
+    },
+    "hazennstuff:terraprismic_barrage": {
+      "default": "terraprismic barrage",
+      "override": ""
+    },
+    "hazennstuff:call_forth_terraprisma": {
+      "default": "call forth terraprisma",
+      "override": ""
+    },
+    "hazennstuff:prismatic_shift": {
+      "default": "prismatic shift",
+      "override": ""
+    },
+    "hazennstuff:nights_edge_strike": {
+      "default": "nights edge strike",
+      "override": ""
+    },
+    "hazennstuff:umbrashift_barrage": {
+      "default": "umbrashift barrage",
+      "override": ""
+    },
+    "hazennstuff:shadow_reaver": {
+      "default": "shadow reaver",
+      "override": ""
+    },
+    "hazennstuff:arcane_cards": {
+      "default": "arcane cards",
+      "override": ""
+    },
+    "hazennstuff:soul_seekers": {
+      "default": "soul seekers",
+      "override": ""
+    },
+    "hazennstuff:shooting_star": {
+      "default": "shooting star",
+      "override": ""
+    },
+    "hazennstuff:cosmic_bolt": {
+      "default": "cosmic bolt",
+      "override": ""
+    },
+    "hazennstuff:evercomet_barrage": {
+      "default": "evercomet barrage",
+      "override": ""
+    },
+    "hazennstuff:moonkissed": {
+      "default": "moonkissed",
+      "override": ""
+    },
+    "hazennstuff:hydrobullet": {
+      "default": "hydrobullet",
+      "override": ""
+    },
+    "hazennstuff:water_bolt": {
+      "default": "water bolt",
+      "override": ""
+    },
+    "hazennstuff:razorblade_typhoon": {
+      "default": "razorblade typhoon",
+      "override": ""
+    },
+    "hazennstuff:trident_jetstream": {
+      "default": "trident jetstream",
+      "override": ""
+    },
+    "hazennstuff:horn_shell": {
+      "default": "horn shell",
+      "override": ""
+    },
+    "gaze:soulward_shield": {
+      "default": "soulward shield",
+      "override": ""
+    },
+    "irons_spellbooks:acupuncture": {
+      "default": "acupuncture",
+      "override": ""
+    },
+    "irons_spellbooks:blood_needles": {
+      "default": "blood needles",
+      "override": ""
+    },
+    "irons_spellbooks:blood_slash": {
+      "default": "blood slash",
+      "override": ""
+    },
+    "irons_spellbooks:blood_step": {
+      "default": "blood step",
+      "override": ""
+    },
+    "irons_spellbooks:devour": {
+      "default": "devour",
+      "override": ""
+    },
+    "irons_spellbooks:heartstop": {
+      "default": "heartstop",
+      "override": ""
+    },
+    "irons_spellbooks:raise_dead": {
+      "default": "raise dead",
+      "override": ""
+    },
+    "irons_spellbooks:ray_of_siphoning": {
+      "default": "ray of siphoning",
+      "override": ""
+    },
+    "irons_spellbooks:wither_skull": {
+      "default": "wither skull",
+      "override": ""
+    },
+    "irons_spellbooks:sacrifice": {
+      "default": "sacrifice",
+      "override": ""
+    },
+    "irons_spellbooks:counterspell": {
+      "default": "counterspell",
+      "override": ""
+    },
+    "irons_spellbooks:dragon_breath": {
+      "default": "dragon breath",
+      "override": ""
+    },
+    "irons_spellbooks:evasion": {
+      "default": "evasion",
+      "override": ""
+    },
+    "irons_spellbooks:magic_arrow": {
+      "default": "magic arrow",
+      "override": ""
+    },
+    "irons_spellbooks:magic_missile": {
+      "default": "magic missile",
+      "override": ""
+    },
+    "irons_spellbooks:starfall": {
+      "default": "starfall",
+      "override": ""
+    },
+    "irons_spellbooks:teleport": {
+      "default": "teleport",
+      "override": ""
+    },
+    "irons_spellbooks:summon_ender_chest": {
+      "default": "summon ender chest",
+      "override": ""
+    },
+    "irons_spellbooks:recall": {
+      "default": "recall",
+      "override": ""
+    },
+    "irons_spellbooks:portal": {
+      "default": "portal",
+      "override": ""
+    },
+    "irons_spellbooks:echoing_strikes": {
+      "default": "echoing strikes",
+      "override": ""
+    },
+    "irons_spellbooks:black_hole": {
+      "default": "black hole",
+      "override": ""
+    },
+    "irons_spellbooks:summon_swords": {
+      "default": "summon swords",
+      "override": ""
+    },
+    "irons_spellbooks:shadow_slash": {
+      "default": "shadow slash",
+      "override": ""
+    },
+    "irons_spellbooks:arcane_shackle": {
+      "default": "arcane shackle",
+      "override": ""
+    },
+    "irons_spellbooks:gravity_fissure": {
+      "default": "gravity fissure",
+      "override": ""
+    },
+    "irons_spellbooks:chain_creeper": {
+      "default": "chain creeper",
+      "override": ""
+    },
+    "irons_spellbooks:fang_strike": {
+      "default": "fang strike",
+      "override": ""
+    },
+    "irons_spellbooks:fang_ward": {
+      "default": "fang ward",
+      "override": ""
+    },
+    "irons_spellbooks:firecracker": {
+      "default": "firecracker",
+      "override": ""
+    },
+    "irons_spellbooks:gust": {
+      "default": "gust",
+      "override": ""
+    },
+    "irons_spellbooks:invisibility": {
+      "default": "invisibility",
+      "override": ""
+    },
+    "irons_spellbooks:lob_creeper": {
+      "default": "lob creeper",
+      "override": ""
+    },
+    "irons_spellbooks:shield": {
+      "default": "shield",
+      "override": ""
+    },
+    "irons_spellbooks:spectral_hammer": {
+      "default": "spectral hammer",
+      "override": ""
+    },
+    "irons_spellbooks:summon_horse": {
+      "default": "summon horse",
+      "override": ""
+    },
+    "irons_spellbooks:summon_vex": {
+      "default": "summon vex",
+      "override": ""
+    },
+    "irons_spellbooks:slow": {
+      "default": "slow",
+      "override": ""
+    },
+    "irons_spellbooks:arrow_volley": {
+      "default": "arrow volley",
+      "override": ""
+    },
+    "irons_spellbooks:wololo": {
+      "default": "wololo",
+      "override": ""
+    },
+    "irons_spellbooks:throw": {
+      "default": "throw",
+      "override": ""
+    },
+    "irons_spellbooks:fang_swirl": {
+      "default": "fang swirl",
+      "override": ""
+    },
+    "irons_spellbooks:scapegoat": {
+      "default": "scapegoat",
+      "override": ""
+    },
+    "irons_spellbooks:blaze_storm": {
+      "default": "blaze storm",
+      "override": ""
+    },
+    "irons_spellbooks:burning_dash": {
+      "default": "burning dash",
+      "override": ""
+    },
+    "irons_spellbooks:fireball": {
+      "default": "fireball",
+      "override": ""
+    },
+    "irons_spellbooks:firebolt": {
+      "default": "firebolt",
+      "override": ""
+    },
+    "irons_spellbooks:fire_breath": {
+      "default": "fire breath",
+      "override": ""
+    },
+    "irons_spellbooks:magma_bomb": {
+      "default": "magma bomb",
+      "override": ""
+    },
+    "irons_spellbooks:wall_of_fire": {
+      "default": "wall of fire",
+      "override": ""
+    },
+    "irons_spellbooks:heat_surge": {
+      "default": "heat surge",
+      "override": ""
+    },
+    "irons_spellbooks:flaming_strike": {
+      "default": "flaming strike",
+      "override": ""
+    },
+    "irons_spellbooks:scorch": {
+      "default": "scorch",
+      "override": ""
+    },
+    "irons_spellbooks:flaming_barrage": {
+      "default": "flaming barrage",
+      "override": ""
+    },
+    "irons_spellbooks:fire_arrow": {
+      "default": "fire arrow",
+      "override": ""
+    },
+    "irons_spellbooks:raise_hell": {
+      "default": "raise hell",
+      "override": ""
+    },
+    "irons_spellbooks:angel_wing": {
+      "default": "angel wing",
+      "override": ""
+    },
+    "irons_spellbooks:blessing_of_life": {
+      "default": "blessing of life",
+      "override": ""
+    },
+    "irons_spellbooks:cloud_of_regeneration": {
+      "default": "cloud of regeneration",
+      "override": ""
+    },
+    "irons_spellbooks:fortify": {
+      "default": "fortify",
+      "override": ""
+    },
+    "irons_spellbooks:greater_heal": {
+      "default": "greater heal",
+      "override": ""
+    },
+    "irons_spellbooks:guiding_bolt": {
+      "default": "guiding bolt",
+      "override": ""
+    },
+    "irons_spellbooks:healing_circle": {
+      "default": "healing circle",
+      "override": ""
+    },
+    "irons_spellbooks:heal": {
+      "default": "heal",
+      "override": ""
+    },
+    "irons_spellbooks:sunbeam": {
+      "default": "sunbeam",
+      "override": ""
+    },
+    "irons_spellbooks:wisp": {
+      "default": "wisp",
+      "override": ""
+    },
+    "irons_spellbooks:divine_smite": {
+      "default": "divine smite",
+      "override": ""
+    },
+    "irons_spellbooks:haste": {
+      "default": "haste",
+      "override": ""
+    },
+    "irons_spellbooks:cleanse": {
+      "default": "cleanse",
+      "override": ""
+    },
+    "irons_spellbooks:cone_of_cold": {
+      "default": "cone of cold",
+      "override": ""
+    },
+    "irons_spellbooks:frost_step": {
+      "default": "frost step",
+      "override": ""
+    },
+    "irons_spellbooks:ice_block": {
+      "default": "ice block",
+      "override": ""
+    },
+    "irons_spellbooks:icicle": {
+      "default": "icicle",
+      "override": ""
+    },
+    "irons_spellbooks:summon_polar_bear": {
+      "default": "summon polar bear",
+      "override": ""
+    },
+    "irons_spellbooks:ray_of_frost": {
+      "default": "ray of frost",
+      "override": ""
+    },
+    "irons_spellbooks:frostwave": {
+      "default": "frostwave",
+      "override": ""
+    },
+    "irons_spellbooks:ice_spikes": {
+      "default": "ice spikes",
+      "override": ""
+    },
+    "irons_spellbooks:ice_tomb": {
+      "default": "ice tomb",
+      "override": ""
+    },
+    "irons_spellbooks:snowball": {
+      "default": "snowball",
+      "override": ""
+    },
+    "irons_spellbooks:frostbite": {
+      "default": "frostbite",
+      "override": ""
+    },
+    "irons_spellbooks:blizzard": {
+      "default": "blizzard",
+      "override": ""
+    },
+    "irons_spellbooks:ascension": {
+      "default": "ascension",
+      "override": ""
+    },
+    "irons_spellbooks:chain_lightning": {
+      "default": "chain lightning",
+      "override": ""
+    },
+    "irons_spellbooks:charge": {
+      "default": "charge",
+      "override": ""
+    },
+    "irons_spellbooks:electrocute": {
+      "default": "electrocute",
+      "override": ""
+    },
+    "irons_spellbooks:lightning_bolt": {
+      "default": "lightning bolt",
+      "override": ""
+    },
+    "irons_spellbooks:lightning_lance": {
+      "default": "lightning lance",
+      "override": ""
+    },
+    "irons_spellbooks:shockwave": {
+      "default": "shockwave",
+      "override": ""
+    },
+    "irons_spellbooks:thunderstorm": {
+      "default": "thunderstorm",
+      "override": ""
+    },
+    "irons_spellbooks:ball_lightning": {
+      "default": "ball lightning",
+      "override": ""
+    },
+    "irons_spellbooks:volt_strike": {
+      "default": "volt strike",
+      "override": ""
+    },
+    "irons_spellbooks:acid_orb": {
+      "default": "acid orb",
+      "override": ""
+    },
+    "irons_spellbooks:blight": {
+      "default": "blight",
+      "override": ""
+    },
+    "irons_spellbooks:poison_arrow": {
+      "default": "poison arrow",
+      "override": ""
+    },
+    "irons_spellbooks:poison_breath": {
+      "default": "poison breath",
+      "override": ""
+    },
+    "irons_spellbooks:poison_splash": {
+      "default": "poison splash",
+      "override": ""
+    },
+    "irons_spellbooks:root": {
+      "default": "root",
+      "override": ""
+    },
+    "irons_spellbooks:spider_aspect": {
+      "default": "spider aspect",
+      "override": ""
+    },
+    "irons_spellbooks:firefly_swarm": {
+      "default": "firefly swarm",
+      "override": ""
+    },
+    "irons_spellbooks:oakskin": {
+      "default": "oakskin",
+      "override": ""
+    },
+    "irons_spellbooks:earthquake": {
+      "default": "earthquake",
+      "override": ""
+    },
+    "irons_spellbooks:stomp": {
+      "default": "stomp",
+      "override": ""
+    },
+    "irons_spellbooks:gluttony": {
+      "default": "gluttony",
+      "override": ""
+    },
+    "irons_spellbooks:touch_dig": {
+      "default": "touch dig",
+      "override": ""
+    },
+    "irons_spellbooks:abyssal_shroud": {
+      "default": "abyssal shroud",
+      "override": ""
+    },
+    "irons_spellbooks:sculk_tentacles": {
+      "default": "sculk tentacles",
+      "override": ""
+    },
+    "irons_spellbooks:sonic_boom": {
+      "default": "sonic boom",
+      "override": ""
+    },
+    "irons_spellbooks:planar_sight": {
+      "default": "planar sight",
+      "override": ""
+    },
+    "irons_spellbooks:telekinesis": {
+      "default": "telekinesis",
+      "override": ""
+    },
+    "irons_spellbooks:eldritch_blast": {
+      "default": "eldritch blast",
+      "override": ""
+    },
+    "irons_spellbooks:pocket_dimension": {
+      "default": "pocket dimension",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:call_forth_the_dead_king": {
+      "default": "call forth the dead king",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:crimson_downpour": {
+      "default": "crimson downpour",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:spectral_blink": {
+      "default": "spectral blink",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:reversal": {
+      "default": "reversal",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:blackout": {
+      "default": "blackout",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:psychic_bolt": {
+      "default": "psychic bolt",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:displacement": {
+      "default": "displacement",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:astral_sense": {
+      "default": "astral sense",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:lingering_strain": {
+      "default": "lingering strain",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:ashen_breath": {
+      "default": "ashen breath",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:meteor_storm": {
+      "default": "meteor storm",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:flames_reborn": {
+      "default": "flames reborn",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:nullflare": {
+      "default": "nullflare",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:shatterpoint": {
+      "default": "shatterpoint",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:aerial_collapse": {
+      "default": "aerial collapse",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:ensnare": {
+      "default": "ensnare",
+      "override": ""
+    },
+    "gametechbcs_spellbooks:acid_rain": {
+      "default": "acid rain",
+      "override": ""
+    }
+  }
+}

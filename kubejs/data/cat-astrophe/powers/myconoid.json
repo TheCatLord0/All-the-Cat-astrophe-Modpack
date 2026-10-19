@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "Expand expand expand",
+  "description": "nom.",
+  "chance": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "irons_lib:armor_pierce",
+    "amount": 4,
+    "operation": "add_value"
+  }
+}

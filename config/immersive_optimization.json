@@ -1,7 +1,7 @@
 {
   "_documentation": "https://github.com/Luke100000/ImmersiveOptimization/wiki",
   "enableEntities": true,
-  "enableBlockEntities": true,
+  "enableBlockEntities": false,
   "optimizeForceLoadedChunks": true,
   "enableDistanceCulling": true,
   "enableTrackingCulling": true,
@@ -28,7 +28,12 @@
     "valkyrienskies": false,
     "create": false,
     "*": true,
-    "minecraft:ender_dragon": false
+    "minecraft:ender_dragon": false,
+    "malum": false,
+    "ae2": false,
+    "mekanism": false,
+    "immersiveengineering": false,
+    "ars_nouveau": false
   },
   "cullProjectiles": false,
   "version": 2,

@@ -1,6 +1,20 @@
 {
-  "type": "neoorigins:scare_entities",
+  "type": "neoorigins:multiple",
   "hidden": true,
-  "name": "Human power???",
-  "description": "Have to make this power since it hides origins with no power which is pain."
+  "name": "Indomitable Human Spirit",
+  "description": "Be The Wall Which Darkness Breaks.",
+  "exhaust": {
+    "type": "neoorigins:action_on_event",
+    "event": "mod_exhaustion",
+    "modifier": {
+      "operation": "multiplication",
+      "value": 0.75
+    }
+  },
+  "regeneration": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "irons_lib:healing_received",
+    "amount": 0.1,
+    "operation": "add_value"
+  }
 }

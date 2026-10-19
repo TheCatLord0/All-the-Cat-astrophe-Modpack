@@ -125,7 +125,7 @@
     var oldIronMana = 0
     var arsAmount = health * (FLAT_ARS_MANA + arsCap.getMaxMana() * 0.05)
     var ironMaxMana = player.getAttributeValue(IronAttributes.MAX_MANA)
-    var ironAmount = health * (10 + ironMaxMana * 0.05)
+    var ironAmount = health * (FLAT_IRONS_MANA + ironMaxMana * 0.05)
 
     try {
       arsCap = new ArsManaCap(player)

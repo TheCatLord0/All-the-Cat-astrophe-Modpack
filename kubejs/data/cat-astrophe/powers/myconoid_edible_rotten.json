@@ -1,7 +1,7 @@
 {
   "type": "neoorigins:edible_item",
   "items": ["minecraft:rotten_flesh"],
-  "nutrition": 4,
+  "nutrition": 10,
   "saturation": 0.1,
   "always_edible": true,
   "hidden": true
