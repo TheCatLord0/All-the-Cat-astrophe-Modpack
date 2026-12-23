@@ -1,0 +1,6 @@
+#Number of item slots a recipe package may hold when produced by the Re-Packager.
+#Keep this at 9 unless another mod expands Create package capacity, in which case set it to that mod's capacity.
+#Each produced package is read back and verified before any ingredients are consumed; if the contents do not round-trip, the craft is skipped instead of voiding items.
+# Default: 9
+# Range: 1 ~ 256
+packageSlots = 9

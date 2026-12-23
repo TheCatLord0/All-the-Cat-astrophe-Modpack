@@ -1,0 +1,6 @@
+{
+  "id": "thecatlord:vertical_slabs",
+  "name": "Vertical Slabs",
+  "type": "remi:group",
+  "regex": ".*vertical_slab.*" 
+}

@@ -1,0 +1,6 @@
+{
+  "id": "thecatlord:bookshelves",
+  "name": "Bookshelves",
+  "type": "remi:group",
+  "regex": ".*bookshelf.*" 
+}

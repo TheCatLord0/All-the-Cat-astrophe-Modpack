@@ -1,0 +1,14 @@
+#How much should Mimicry heal depending on how much damage you deal
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+mimicry_heal_percent = 0.25
+#How much damage should be inflicted based off target health
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+corpus_damage_percent = 0.25
+#At what stack of Corpus does damage get inflicted
+# Default: 10
+# Range: > 1
+corpus_damage_stack = 10
+#For normal gameplay this shouldn't need to be used!
+enable_debug = false

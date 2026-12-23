@@ -1,0 +1,12 @@
+[general]
+	#Use the custom ghost shader (fresnel rim glow, shimmer). Disable to fall back to plain translucent rendering if the shader causes issues on your system.
+	use_shaders = true
+	#Render the vertical light beam above your grave.
+	show_beam = true
+	#Log extra client-side diagnostic information.
+	debug_logging = false
+	#Appearance of graves in the world and grave browser on this client.
+	#Allowed Values: SPIRIT, HEADSTONE, LEDGER, CROSS
+	grave_appearance = "HEADSTONE"
+	#Show the grave appearance command at the next death handled by Graveless, then turn this off. Set false to skip the hint.
+	show_grave_appearance_hint = false

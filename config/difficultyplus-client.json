@@ -1,0 +1,77 @@
+{
+  "show_overlay": true,
+  "overlay_opacity": 1.0,
+  "minimap_overlay": true,
+  "world_map_overlay": true,
+  "show_tooltips": true,
+  "show_resistances": true,
+  "persist": true,
+  "minimap_style": "OUTLINE",
+  "world_map_style": "WASH",
+  "opacity": 0.35,
+  "wash_opacity": 0.12,
+  "border_opacity": 0.85,
+  "step_opacity": 0.55,
+  "smooth_borders": true,
+  "smoothing": 1,
+  "colour_by_level": false,
+  "colour_mode": "ZONE",
+  "relative_safe_gap": 3,
+  "relative_warn_gap": 10,
+  "relative_danger_gap": 25,
+  "relative_cleared_gap": 10,
+  "level_colours": [
+    {
+      "level": 0,
+      "colour": "#A9BCC6"
+    },
+    {
+      "level": 10,
+      "colour": "#86ADD0"
+    },
+    {
+      "level": 20,
+      "colour": "#5F92D0"
+    },
+    {
+      "level": 30,
+      "colour": "#4A6FC2"
+    },
+    {
+      "level": 40,
+      "colour": "#D6B24C"
+    },
+    {
+      "level": 50,
+      "colour": "#DB8B45"
+    },
+    {
+      "level": 60,
+      "colour": "#D2643F"
+    },
+    {
+      "level": 70,
+      "colour": "#BE3F3F"
+    },
+    {
+      "level": 80,
+      "colour": "#A23466"
+    },
+    {
+      "level": 90,
+      "colour": "#7E3A9C"
+    },
+    {
+      "level": 100,
+      "colour": "#6544A8"
+    },
+    {
+      "level": 110,
+      "colour": "#4F3C93"
+    },
+    {
+      "level": 120,
+      "colour": "#3F2F7A"
+    }
+  ]
+}

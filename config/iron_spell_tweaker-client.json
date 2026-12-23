@@ -1,0 +1,9 @@
+{
+  "showTitleScreenButton": true,
+  "showPauseScreenButton": true,
+  "buttonStyle": "SQUARE",
+  "titleScreenXOffset": 0,
+  "titleScreenYOffset": 0,
+  "pauseScreenXOffset": 0,
+  "pauseScreenYOffset": 0
+}

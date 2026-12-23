@@ -1,0 +1,7 @@
+{
+  "id": "thecatlord:stones",
+  "name": "Stones",
+  "priority": -2,
+  "type": "remi:group",
+  "contents": ["#c:stones", "#c:cobblestones"] 
+}

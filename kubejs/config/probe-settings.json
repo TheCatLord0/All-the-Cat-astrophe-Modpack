@@ -1,0 +1,14 @@
+{
+    "probejs.classScanning": false,
+    "probejs.complete": true,
+    "probejs.modHash": 7967619069623179029,
+    "probejs.fullScanMods": [
+        "minecraft",
+        "kubejs",
+        "neoforge"
+    ],
+    "probejs.generateBeans": true,
+    "probejs.hintsForLLM": true,
+    "probejs.newGame": false,
+    "probejs.reset": true
+}

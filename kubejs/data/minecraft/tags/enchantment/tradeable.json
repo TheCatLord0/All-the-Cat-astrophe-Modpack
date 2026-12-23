@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "cat-astrophe:tri_shot",
+      "required": false
+    },
+    {
+      "id": "cat-astrophe:shotgun",
+      "required": false
+    },
+    {
+      "id": "cat-astrophe:arcane_protection",
+      "required": false
+    }
+  ]
+}

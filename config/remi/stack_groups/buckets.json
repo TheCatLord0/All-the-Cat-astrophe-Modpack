@@ -1,0 +1,6 @@
+{
+  "id": "thecatlord:buckets",
+  "name": "Buckets",
+  "type": "remi:group",
+  "regex": ".*bucket.*" 
+}

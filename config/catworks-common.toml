@@ -1,0 +1,4 @@
+#Should Blaze Burner duplication be enabled?
+blaze_burner_recipe = true
+#Should the base Precision Mechanism recipe be replaced?
+precision_mechanism_replace = false

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "items": {
+    "irons_spellbooks:gold_crown": {
+      "hidden": true
+    },
+    "ars_elemental:debug": {
+      "hidden": true
+    },
+    "supplementaries:jar": {
+      "hidden": true
+    },
+    "supplementaries:cage": {
+      "hidden": true
+    },
+    "minecraft:netherite_spear": {
+      "hidden": true
+    },
+    "minecraft:diamond_spear": {
+      "hidden": true
+    },
+    "minecraft:copper_spear": {
+      "hidden": true
+    },
+    "minecraft:stone_spear": {
+      "hidden": true
+    },
+    "minecraft:iron_spear": {
+      "hidden": true
+    },
+    "minecraft:golden_spear": {
+      "hidden": true
+    },
+    "minecraft:wooden_spear": {
+      "hidden": true
+    }
+  },
+  "classes": {},
+  "mods": {}
+}

@@ -1,0 +1,84 @@
+#Should Firework Glyph work on players?
+firework_glyph_players = true
+#Should Blink Glyph not be able to teleport players while holding a warpscroll?
+blink_glyph_players = true
+#Should Lodestone mod not make all magic damage ignore damage resistances such as Protection and Armor stat?
+lodestone_magic_fix = true
+
+[one_shot_protection]
+	#List of damage types that can still one-shot.
+	oneshot_protection_blacklist = ["minecraft:fall", "minecraft:generic_kill"]
+	#The %hp needed to survive a one-shot.
+	# Default: 0.9
+	# Range: 0.0 ~ 1.0
+	oneshot_protection_threshold = 0.9
+	#The time in seconds before protection goes off cooldown.
+	# Default: 10
+	# Range: > 0
+	oneshot_protection_cooldown = 10
+	#Should particles and sounds play upon successful protection?
+	oneshot_protection_flair = true
+
+[boss_damage_cap]
+	#List of damage types that can bypass boss damage cap.
+	boss_damage_cap_blacklist = ["minecraft:fall", "minecraft:generic_kill"]
+	#The max amount of damage a boss can take in a hit.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	boss_damage_cap_limit = 0.1
+
+[grace]
+	#List of damage types that can bypass Grace damage immunity.
+	grace_blacklist = ["minecraft:generic_kill"]
+	#Should respawning grant Grace?
+	grace_respawn = true
+	#Should joining grant Grace?
+	grace_join = true
+
+[mobs]
+	#How much health a skeleton has
+	# Default: 12
+	# Range: > 1
+	skeleton_health = 12
+	#The chance a Skeleton dodges an attack
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	skeleton_dodge_chance = 0.2
+	#The amount of Armor Pierce a zombie has.
+	# Default: 2
+	# Range: > 0
+	zombie_armor_pierce = 2
+	#The chance a Spider dodges an attack.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	spider_dodge_chance = 0.2
+	#The amount of resistance bosses get against Ars Nouveau.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	boss_spell_resistance = 0.7
+	#The amount of resistance Players get against Ars Nouveau.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	player_spell_resistance = 0.6
+	#The amount of resistance other mobs get against Ars Nouveau.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	mob_spell_resistance = 0.2
+
+[items]
+	#The time in seconds before Teleportation Amulet can give Evasion.
+	# Default: 5
+	# Range: > 0
+	teleporation_amulet_cooldown = 5
+	#How long should Stabilized Warpscroll be on cooldown after warp?.
+	# Default: 10
+	# Range: 0 ~ 107374182
+	stabilized_warpscroll_cooldown = 10
+	#How long should Warpscroll be on cooldown after warp?.
+	# Default: 5
+	# Range: 0 ~ 107374182
+	warpscroll_cooldown = 5
+	#How long should Portable Teleporter be on cooldown after teleport?.
+	# Default: 5
+	# Range: > 0
+	portable_teleporter_cooldown = 5

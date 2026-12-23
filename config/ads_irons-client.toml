@@ -1,0 +1,42 @@
+#Aim-down-sights pose. Every gun is centered on its muzzle automatically; these adjust all guns.
+#Edit while in game to tune; changes apply on save.
+[ads]
+	#Allow aiming down sights with guns.
+	enabled = true
+	#How far the muzzle sits below the crosshair, as a slope (drop per block of distance).
+	#Larger lowers the gun.
+	# Default: 0.154
+	# Range: -1.0 ~ 1.0
+	sightDrop = 0.154
+	#Per-gun sightDrop, as "item_id=value". Smaller raises that gun.
+	sightDropOverrides = ["irons_artifice:musket=0.12"]
+	#Sideways shift from centered, in blocks. Positive moves right.
+	# Default: 0.0
+	# Range: -2.0 ~ 2.0
+	horizontalOffset = 0.0
+	#Shift in blocks. Positive moves the gun toward the camera.
+	# Default: 0.0
+	# Range: -2.0 ~ 2.0
+	forwardOffset = 0.0
+	#Extra rotation in degrees (X axis). 0 points the barrel straight ahead.
+	# Default: 0.0
+	# Range: -180.0 ~ 180.0
+	pitch = 0.0
+	#Extra rotation in degrees (Y axis).
+	# Default: 0.0
+	# Range: -180.0 ~ 180.0
+	yaw = 0.0
+	#Extra rotation in degrees (Z axis).
+	# Default: 0.0
+	# Range: -180.0 ~ 180.0
+	roll = 0.0
+	#Field of view multiplier while fully aimed.
+	# Default: 0.85
+	# Range: 0.1 ~ 1.0
+	fovMultiplier = 0.85
+	#Ticks to go from hip to fully aimed.
+	# Default: 4
+	# Range: 1 ~ 40
+	transitionTicks = 4
+	#Hide the crosshair while aiming.
+	hideCrosshair = false
