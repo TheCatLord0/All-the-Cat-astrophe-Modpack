@@ -1,9 +1,0 @@
-{
-  "id": "minecraft:fence_gates",
-  "name": "Fence Gates",
-  "type": "remi:group",
-  "contents": [
-    "#minecraft:fence_gates"
-  ],
-  "regex": ".*fence_gate.*"
-}

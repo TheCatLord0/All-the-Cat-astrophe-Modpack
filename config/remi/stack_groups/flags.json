@@ -1,6 +1,0 @@
-{
-  "id": "thecatlord:flags",
-  "name": "Flags",
-  "type": "remi:group",
-  "regex": ".*flag.*" 
-}

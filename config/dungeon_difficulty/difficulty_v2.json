@@ -94,7 +94,7 @@
               "attribute": "irons_spellbooks:spell_resist",
               "operation": "MULTIPLY_BASE",
               "randomness": 0.05,
-              "value": 0.1,
+              "value": 0.05,
               "offset": 0.0
             },
             {
@@ -123,19 +123,7 @@
         }
       ],
       "difficultyplus": {
-        "mob_resistances": [
-          {
-            "targets": {
-              "attitude": "ANY",
-              "type": ""
-            },
-            "percent": 0.0,
-            "flat": 0.0,
-            "min_level": 0,
-            "max_level": 0,
-            "scope": "FROZEN"
-          }
-        ],
+        "mob_resistances": [],
         "player_resistances": [],
         "zone_effects": []
       }
@@ -320,56 +308,8 @@
     }
   ],
   "loot_scaling": {
-    "armor": [
-      {
-        "item_matches": {
-          "id": "",
-          "loot_table_regex": "",
-          "rarity_regex": ""
-        },
-        "attributes": [
-          {
-            "attribute": "minecraft:generic.armor",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.0,
-            "value": 0.1,
-            "offset": 0.0
-          },
-          {
-            "attribute": "minecraft:generic.max_health",
-            "operation": "ADDITION",
-            "randomness": 0.0,
-            "value": 1.0,
-            "offset": 0.0
-          }
-        ]
-      }
-    ],
-    "weapons": [
-      {
-        "item_matches": {
-          "id": "",
-          "loot_table_regex": "",
-          "rarity_regex": ""
-        },
-        "attributes": [
-          {
-            "attribute": "damage",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.05,
-            "value": 0.1,
-            "offset": 0.0
-          },
-          {
-            "attribute": "power",
-            "operation": "MULTIPLY_BASE",
-            "randomness": 0.05,
-            "value": 0.1,
-            "offset": 0.0
-          }
-        ]
-      }
-    ],
+    "armor": [],
+    "weapons": [],
     "smithing_upgrade": {
       "enabled": true,
       "add_upon_upgrade": 0,
@@ -386,6 +326,35 @@
         "level": 0
       },
       "zones": [
+        {
+          "zone_matches": {
+            "structure": "~cataclysm"
+          },
+          "difficulty": {
+            "name": "death",
+            "level": 10
+          },
+          "difficultyplus": {
+            "level_range": {
+              "mode": "RELATIVE",
+              "min": 5,
+              "max": 15,
+              "region_size": 512,
+              "biome_fill": false,
+              "biome_fill_cap": 1024,
+              "lock_on_generation": false
+            },
+            "distance_scaling": {
+              "enabled": false,
+              "override": false,
+              "scale_fallback": true,
+              "grace_radius": 0,
+              "per_blocks": 1000,
+              "add_level": 1,
+              "max_add": 0
+            }
+          }
+        },
         {
           "zone_matches": {
             "structure": "#dungeon_difficulty:level_3"
@@ -562,12 +531,6 @@
         }
       ],
       "zone_specifiers": [
-        {
-          "zone_matches": {
-            "structure": "~cataclysm"
-          },
-          "difficulty_name": "death"
-        },
         {
           "zone_matches": {
             "structure": "#dungeon_difficulty:bosses"
@@ -824,6 +787,7 @@
       "weights": [],
       "player_below": {
         "enabled": true,
+        "curve": "LOGARITHMIC",
         "dealt_per_level": 0.15,
         "taken_per_level": 0.1,
         "min_multiplier": 0.25,
@@ -831,6 +795,7 @@
       },
       "player_above": {
         "enabled": false,
+        "curve": "LOGARITHMIC",
         "dealt_per_level": 0.1,
         "taken_per_level": 0.05,
         "min_multiplier": 0.25,
@@ -840,6 +805,7 @@
         "enabled": false,
         "attacker_below": {
           "enabled": true,
+          "curve": "LOGARITHMIC",
           "dealt_per_level": 0.15,
           "taken_per_level": 0.0,
           "min_multiplier": 0.25,
@@ -847,6 +813,7 @@
         },
         "attacker_above": {
           "enabled": true,
+          "curve": "LOGARITHMIC",
           "dealt_per_level": 0.1,
           "taken_per_level": 0.0,
           "min_multiplier": 0.25,

@@ -1,6 +1,0 @@
-{
-  "id": "thecatlord:cushions",
-  "name": "Cushions",
-  "type": "remi:group",
-  "regex": ".*cushion.*"
-}

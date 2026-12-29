@@ -1,0 +1,5 @@
+{
+  "block_states": {"occultism:iesnium_ore": "minecraft:netherrack"},
+  "items": {},
+  "advancement": "cataclysm:kill_monstrosity"
+}

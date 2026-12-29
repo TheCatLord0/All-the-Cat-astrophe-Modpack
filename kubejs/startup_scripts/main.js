@@ -328,18 +328,3 @@ ItemEvents.modification(event => {
     })
   })
 })
-
-ItemEvents.modification(event => {
-  event.modify(/iceandfire:armor_.*_helmet/, item => {
-    item.maxDamage = 165
-  })
-  event.modify(/iceandfire:armor_.*_chestplate/, item => {
-    item.maxDamage = 240
-  })
-  event.modify(/iceandfire:armor_.*_leggings/, item => {
-    item.maxDamage = 225
-  })
-  event.modify(/iceandfire:armor_.*_boots/, item => {
-    item.maxDamage = 195
-  })
-})

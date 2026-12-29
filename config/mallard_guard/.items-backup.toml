@@ -9,8 +9,8 @@ configRevision = 149
 
 [emptyHand]
 	#Values of the empty hand that differ from the Default Values. guard=1 lets it guard.
-	values = "guard=1;reduction=25;blocks=2;breakDamage=5;movement=85;healing=5;perfectReturn=125"
+	values = "guard=1;reduction=25;blocks=2;breakDamage=5;movement=85;healing=5;parryReturn=0;perfectReturn=25"
 
 [items]
 	#One entry per item with its own values: mod:item[key=value;@damage_type=1]. guard=1 or guard=0 switches it on or off. Only changed values are stored; an entry that can't be read is skipped.
-	values = []
+	values = ["block_factorys_bosses:ice_gauntlet[guard=0]"]

@@ -43,7 +43,7 @@ lodestone_magic_fix = true
 	#The chance a Skeleton dodges an attack
 	# Default: 0.2
 	# Range: 0.0 ~ 1.0
-	skeleton_dodge_chance = 0.2
+	skeleton_dodge_chance = 0.0
 	#The amount of Armor Pierce a zombie has.
 	# Default: 2
 	# Range: > 0
@@ -51,7 +51,7 @@ lodestone_magic_fix = true
 	#The chance a Spider dodges an attack.
 	# Default: 0.2
 	# Range: 0.0 ~ 1.0
-	spider_dodge_chance = 0.2
+	spider_dodge_chance = 0.0
 	#The amount of resistance bosses get against Ars Nouveau.
 	# Default: 0.7
 	# Range: 0.0 ~ 1.0

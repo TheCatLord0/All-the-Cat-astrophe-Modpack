@@ -1,9 +1,0 @@
-{
-  "id": "minecraft:logs",
-  "name": "Logs",
-  "type": "remi:group",
-  "contents": [
-    "#minecraft:logs",
-    "#quark:hollow_logs"
-  ]
-}

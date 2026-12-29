@@ -1,6 +1,0 @@
-{
-  "id": "thecatlord:posts",
-  "name": "Posts",
-  "type": "remi:group",
-  "contents": ["#quark:posts"] 
-}
