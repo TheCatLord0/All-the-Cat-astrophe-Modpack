@@ -19,11 +19,11 @@ configRevision = 149
 		#Follow-Up Parries: How long a successful parry keeps catching more hits. 0 turns it off. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 5
 		# Range: 0 ~ 20
-		followUpTicks = 5
+		followUpTicks = 8
 		#Facing Angle: Width of the parry cone around where you look. 360° covers every direction. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 90
 		# Range: 0 ~ 360
-		facingAngle = 89
+		facingAngle = 90
 		#Parry Mode: Hold keeps the window open only while the key is held. Tap opens the whole window from one press. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 1
 		# Range: 0 ~ 1
@@ -41,7 +41,7 @@ configRevision = 149
 		#Damage Before Break: Blocked damage before the guard breaks, each hit counted in full. The guard breaks at this or the block count, whichever comes first. 0 turns this limit off. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 15
 		# Range: 0 ~ 200
-		damageBeforeBreak = 15
+		damageBeforeBreak = 100
 		#Guard Break Recharge: Wait after a guard break before guarding again. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 80
 		# Range: 1 ~ 200
@@ -73,7 +73,7 @@ configRevision = 149
 		#Parry Healing: Hearts a perfect parry heals; regular parries heal half. 0 turns it off. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 0
 		# Range: 0 ~ 5
-		parryHealingHearts = 2
+		parryHealingHearts = 0
 		#Retaliation Basis: Damage Taken returns a share of the damage you parried. Weapon Damage returns your guarding item's full hit, up to the retaliation cap. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 0
 		# Range: 0 ~ 1
@@ -81,11 +81,11 @@ configRevision = 149
 		#Regular Retaliation: Share of the parried damage returned to the attacker. 0 turns it off. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 0
 		# Range: 0 ~ 200
-		regularRetaliation = 0
+		regularRetaliation = 25
 		#Perfect Retaliation: Share of the perfect-parried damage returned to the attacker. Shields deal it to everything in their cone. 0 turns it off. Every item that isn't a shield guards with it unless it sets its own.
 		# Default: 50
 		# Range: 0 ~ 200
-		perfectRetaliation = 50
+		perfectRetaliation = 125
 
 	[global.whenParried]
 		#Stun Length: How long a parried attacker can't move, attack or guard. 0 turns it off. Every item that isn't a shield guards with it unless it sets its own.
@@ -133,7 +133,7 @@ configRevision = 149
 		#Block Explosions: A held block reduces explosion damage. Every item that isn't a shield guards with it unless it sets its own.
 		blockExplosions = true
 		#Damage types whose parry rule differs from the built-in one, as damage_type_id=1 or =0, separated by commas. Configure in game.
-		sources = "minecraft:lightning_bolt=1,minecraft:generic_kill=1,minecraft:stalagmite=1,minecraft:dragon_breath=1,minecraft:falling_stalactite=1,minecraft:falling_anvil=1,minecraft:bad_respawn_point=1,minecraft:out_of_world=1,minecraft:in_fire=1,minecraft:on_fire=1,minecraft:lava=1,minecraft:magic=1,minecraft:wither=1,minecraft:falling_block=1,minecraft:cactus=1,minecraft:cramming=1,minecraft:campfire=1,minecraft:drown=1,minecraft:dry_out=1,minecraft:freeze=1,minecraft:hot_floor=1,minecraft:in_wall=1,minecraft:indirect_magic=1,minecraft:outside_border=1,minecraft:starve=1,minecraft:sweet_berry_bush=1"
+		sources = "minecraft:in_fire=1,minecraft:on_fire=1,minecraft:lava=1,minecraft:magic=1,minecraft:wither=1,minecraft:lightning_bolt=1,minecraft:falling_block=1,minecraft:bad_respawn_point=1,minecraft:cactus=1,minecraft:campfire=1,minecraft:cramming=1,minecraft:dragon_breath=1,minecraft:drown=1,minecraft:dry_out=1,minecraft:falling_anvil=1,minecraft:falling_stalactite=1,minecraft:freeze=1,minecraft:generic_kill=1,minecraft:hot_floor=1,minecraft:in_wall=1,minecraft:indirect_magic=1,minecraft:out_of_world=1,minecraft:outside_border=1,minecraft:stalagmite=1,minecraft:starve=1,minecraft:sweet_berry_bush=1"
 
 [rules]
 	#Allow parries.
@@ -263,7 +263,7 @@ configRevision = 149
 	# Range: 20 ~ 1200
 	tacticalCooldownTicks = 100
 	#Only these exact entity IDs can guard. Of them, vanilla zombies, skeletons, piglins, vindicators and pillagers can also receive generated gear. Comma-separated; bosses remain excluded. Empty means none.
-	whitelist = "minecraft:skeleton,minecraft:zombie,minecraft:piglin,minecraft:zombified_piglin,minecraft:bogged,minecraft:husk"
+	whitelist = "minecraft:skeleton,minecraft:zombie,minecraft:piglin,minecraft:zombified_piglin,minecraft:bogged,minecraft:husk,irons_spellbooks:fire_boss"
 	#Return damage on regular mob parries using the regular server multiplier. Shield regular parries return no damage.
 	regularRetaliation = true
 	#Return damage on perfect mob parries using the perfect server multiplier, or shield retaliation for shields.
@@ -287,9 +287,9 @@ configRevision = 149
 	#Chance to add assigned equipment to a fresh whitelisted vanilla humanoid. Only empty slots are filled; weapons, shields and armor a mob spawned with stay. Independent of Difficulty.
 	# Default: 50
 	# Range: 0 ~ 100
-	gearChance = 50
+	gearChance = 25
 	#Allowed mob spawn equipment. IDs, #tags, @mods and ! exceptions use the shared assignment rules. Only usable equipment enters the gear pool.
-	gearWhitelist = "minecraft:leather_helmet,minecraft:leather_chestplate,minecraft:leather_leggings,minecraft:leather_boots,minecraft:chainmail_helmet,minecraft:chainmail_chestplate,minecraft:chainmail_leggings,minecraft:chainmail_boots,minecraft:iron_helmet,minecraft:iron_chestplate,minecraft:iron_leggings,minecraft:iron_boots,minecraft:wooden_sword,minecraft:wooden_pickaxe,minecraft:wooden_shovel,minecraft:stone_sword,minecraft:stone_pickaxe,minecraft:stone_shovel,minecraft:iron_sword,minecraft:iron_shovel,minecraft:golden_sword,minecraft:golden_shovel,minecraft:iron_pickaxe,minecraft:golden_pickaxe"
+	gearWhitelist = "minecraft:leather_helmet,minecraft:leather_chestplate,minecraft:leather_leggings,minecraft:leather_boots,minecraft:chainmail_helmet,minecraft:chainmail_chestplate,minecraft:chainmail_leggings,minecraft:chainmail_boots,minecraft:iron_helmet,minecraft:iron_chestplate,minecraft:iron_leggings,minecraft:iron_boots,minecraft:wooden_sword,minecraft:wooden_pickaxe,minecraft:stone_sword,minecraft:stone_pickaxe,minecraft:iron_sword,minecraft:golden_sword,minecraft:iron_pickaxe,minecraft:golden_pickaxe,farmersdelight:iron_knife"
 	#Disallowed mob spawn equipment; overrides the whitelist. Items absent from the whitelist are not generated.
 	gearBlacklist = ""
 	#Hottest color of mob parry particles: new Flying Sparks, tracers and the impact.

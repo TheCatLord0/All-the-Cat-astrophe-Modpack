@@ -33,7 +33,8 @@
         'immersiveengineering:crafting/nugget_silver_to_ingot_silver',
         'immersiveengineering:crafting/raw_lead_to_raw_block_lead',
         'quark:tweaks/smelting/bone_meal_utility',
-        "/^spectrum:smelting/blackslag_ores/.*/",
+        /^spectrum:smelting\/blackslag_ores\/.*/,
+        /^spectrum:blasting\/blackslag_ores\/.*/,
         'occultism:smelting/silver_ingot_from_dust',
         'mekanism:processing/uranium/ingot/from_ore_smelting',
         'immersiveengineering:smelting/ingot_lead3',
@@ -48,7 +49,6 @@
         'occultism:blasting/silver_ingot_from_dust',
         'mekanism:processing/uranium/ingot/from_ore_blasting',
         'immersiveengineering:smelting/ingot_silver_from_blasting3',
-        "/^spectrum:blasting/blackslag_ores/.*/",
         'mekanism:processing/lead/ingot/from_dust_blasting',
         'immersiveengineering:smelting/ingot_silver_from_blasting',
         'immersiveengineering:smelting/ingot_lead_from_blasting3',
@@ -101,14 +101,6 @@
         ],
             {
                 C: `minecraft:copper_ingot`
-            })
-        // Beautify Bookstack Adjustment
-        event.remove({ output: 'beautify:bookstack' })
-        event.shaped('beautify:bookstack', [
-            'BBB'
-        ],
-            {
-                B: `minecraft:book`
             })
         // Eidolon Candle Adjustment
         event.remove({ output: 'eidolon_repraised:candle' })

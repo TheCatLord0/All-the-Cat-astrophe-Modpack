@@ -1,7 +1,0 @@
-{
-  "id": "thecatlord:bricks",
-  "name": "Bricks",
-  "priority": -1,
-  "type": "remi:group",
-  "regex": ".*bricks?.*" 
-}

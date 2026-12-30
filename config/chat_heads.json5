@@ -11,5 +11,6 @@
 		"<Amethystborne>": "there",
 		"<TheCatLord0>": "30%",
 		"<masterfuldummy>": "ruined"
-	}
+	},
+	"detectNameAliases": true
 }

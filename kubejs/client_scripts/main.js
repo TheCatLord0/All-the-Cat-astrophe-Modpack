@@ -1,15 +1,3 @@
-KeyBindJSEvents.modify(event => {
-    event.remove('key.ars_nouveau.qc1')
-    event.remove('key.ars_nouveau.qc2')
-    event.remove('key.ars_nouveau.qc3')
-    event.remove('key.ars_nouveau.qc4')
-    event.remove('key.ars_nouveau.qc5')
-    event.remove('key.ars_nouveau.qc6')
-    event.remove('key.ars_nouveau.qc7')
-    event.remove('key.ars_nouveau.qc8')
-    event.remove('key.ars_nouveau.qc9')
-    event.remove('key.ars_nouveau.qc10')
-})
 ItemEvents.modifyTooltips(event => {
     const levelBonus = Text.of('+1 level to ').yellow()
     event.modify('irons_spellbooks:villager_spell_book', tooltip => {

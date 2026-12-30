@@ -33,6 +33,11 @@
     "ae2": false,
     "malum": false
   },
+  "blockEntities": {
+    "the_bumblezone:potion_candle": false,
+    "the_bumblezone:essence_block": false,
+    "*": true
+  },
   "cullProjectiles": false,
   "version": 2,
   "name": "immersive_optimization"

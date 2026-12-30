@@ -382,7 +382,7 @@
 	#Set a value below 1.0 to speed up rituals. Please ensure to use a preceding 0 for values below 1.0, e.g. '0.05' instead of '.05', otherwise Nightconfig (NeoForge's config sytem) will reset the value to 1.0.
 	# Default: 1.0
 	# Range: 0.05 ~ 1.7976931348623157E308
-	ritualDurationMultiplier = 1.0
+	ritualDurationMultiplier = 0.75
 
 #Item Settings
 [items]
