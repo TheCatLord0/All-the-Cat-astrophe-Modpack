@@ -1,0 +1,74 @@
+{
+  "tab": "weapons",
+  "details": true,
+  "showRemoved": false,
+  "showHidden": false,
+  "zoom": 0,
+  "differencesOnly": false,
+  "views": {
+    "armor": {
+      "columns": [
+        "name",
+        "minecraft:generic.armor",
+        "minecraft:generic.armor_toughness",
+        "minecraft:generic.knockback_resistance",
+        "durability",
+        "slot",
+        "mod"
+      ],
+      "sort": "minecraft:generic.armor",
+      "descending": true
+    },
+    "weapons": {
+      "columns": [
+        "name",
+        "minecraft:generic.attack_damage",
+        "minecraft:generic.attack_speed",
+        "dps",
+        "durability",
+        "mod"
+      ],
+      "sort": "dps",
+      "descending": true
+    },
+    "ranged": {
+      "columns": [
+        "name",
+        "ranged_damage",
+        "gun.pellets",
+        "gun.shots",
+        "dps",
+        "gun.armor_pen",
+        "gun.crit_chance",
+        "durability",
+        "mod"
+      ],
+      "sort": "name",
+      "descending": false
+    },
+    "all": {
+      "columns": [
+        "name",
+        "kind",
+        "minecraft:generic.attack_damage",
+        "minecraft:generic.armor",
+        "durability",
+        "mod"
+      ],
+      "sort": "name",
+      "descending": false
+    }
+  },
+  "charts": [],
+  "logScale": true,
+  "target": 0.0,
+  "farRings": false,
+  "singlePieces": false,
+  "rankBy": "dps",
+  "arrow": "",
+  "rankHits": false,
+  "rankMods": false,
+  "rankTier": false,
+  "rankCan": false,
+  "layout": 2
+}

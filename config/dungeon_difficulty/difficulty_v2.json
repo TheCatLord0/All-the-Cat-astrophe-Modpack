@@ -337,8 +337,37 @@
           "difficultyplus": {
             "level_range": {
               "mode": "RELATIVE",
-              "min": 5,
-              "max": 15,
+              "min": 15,
+              "max": 25,
+              "region_size": 512,
+              "biome_fill": false,
+              "biome_fill_cap": 1024,
+              "lock_on_generation": false
+            },
+            "distance_scaling": {
+              "enabled": false,
+              "override": false,
+              "scale_fallback": true,
+              "grace_radius": 0,
+              "per_blocks": 1000,
+              "add_level": 1,
+              "max_add": 0
+            }
+          }
+        },
+        {
+          "zone_matches": {
+            "structure": "irons_spellbooks:catacombs"
+          },
+          "difficulty": {
+            "name": "death",
+            "level": 10
+          },
+          "difficultyplus": {
+            "level_range": {
+              "mode": "RELATIVE",
+              "min": 15,
+              "max": 25,
               "region_size": 512,
               "biome_fill": false,
               "biome_fill_cap": 1024,
@@ -562,6 +591,64 @@
       "zones": [
         {
           "zone_matches": {
+            "structure": "~cataclysm"
+          },
+          "difficulty": {
+            "name": "death",
+            "level": 10
+          },
+          "difficultyplus": {
+            "level_range": {
+              "mode": "RELATIVE",
+              "min": 15,
+              "max": 25,
+              "region_size": 512,
+              "biome_fill": false,
+              "biome_fill_cap": 1024,
+              "lock_on_generation": false
+            },
+            "distance_scaling": {
+              "enabled": false,
+              "override": false,
+              "scale_fallback": true,
+              "grace_radius": 0,
+              "per_blocks": 1000,
+              "add_level": 1,
+              "max_add": 0
+            }
+          }
+        },
+        {
+          "zone_matches": {
+            "structure": "irons_spellbooks:citadel"
+          },
+          "difficulty": {
+            "name": "death",
+            "level": 10
+          },
+          "difficultyplus": {
+            "level_range": {
+              "mode": "RELATIVE",
+              "min": 15,
+              "max": 25,
+              "region_size": 512,
+              "biome_fill": false,
+              "biome_fill_cap": 1024,
+              "lock_on_generation": false
+            },
+            "distance_scaling": {
+              "enabled": false,
+              "override": false,
+              "scale_fallback": true,
+              "grace_radius": 0,
+              "per_blocks": 1000,
+              "add_level": 1,
+              "max_add": 0
+            }
+          }
+        },
+        {
+          "zone_matches": {
             "structure": "#dungeon_difficulty:level_4"
           },
           "difficulty": {
@@ -642,6 +729,35 @@
         "level": 4
       },
       "zones": [
+        {
+          "zone_matches": {
+            "structure": "~cataclysm"
+          },
+          "difficulty": {
+            "name": "death",
+            "level": 10
+          },
+          "difficultyplus": {
+            "level_range": {
+              "mode": "RELATIVE",
+              "min": 15,
+              "max": 25,
+              "region_size": 512,
+              "biome_fill": false,
+              "biome_fill_cap": 1024,
+              "lock_on_generation": false
+            },
+            "distance_scaling": {
+              "enabled": false,
+              "override": false,
+              "scale_fallback": true,
+              "grace_radius": 0,
+              "per_blocks": 1000,
+              "add_level": 1,
+              "max_add": 0
+            }
+          }
+        },
         {
           "zone_matches": {
             "biome": "minecraft:the_end"

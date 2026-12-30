@@ -13,4 +13,4 @@ configRevision = 149
 
 [items]
 	#One entry per item with its own values: mod:item[key=value;@damage_type=1]. guard=1 or guard=0 switches it on or off. Only changed values are stored; an entry that can't be read is skipped.
-	values = ["block_factorys_bosses:ice_gauntlet[guard=0]"]
+	values = []

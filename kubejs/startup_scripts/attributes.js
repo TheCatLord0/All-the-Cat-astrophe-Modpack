@@ -96,7 +96,7 @@ ItemEvents.modification(event => {
     attributeAddition(`aquamirae:abyssal_boots`, 'feet', [[damage, 0.075, 'add_multiplied_base'], [critChance, 5, 'add_value'], [critDamage, 50, 'add_value']])
     attributeAddition(`spectrum:bedrock_${piece}`, slot, [[damage, 0.075, 'add_multiplied_base'], [toughness, 3, 'add_value'], [toughness, 0.1, 'add_multiplied_base'], [armor, 0.1, 'add_multiplied_base'], [spellResist, 0.25, 'add_value']])
     attributeAddition(`cataclysm:ignitium_${piece}`, slot, [[damage, 0.2, 'add_multiplied_base'], [armorPierce, 0.1, 'add_value'], [fireDamage, 2, 'add_value'], [currentHP, 0.025, 'add_value']])
-    attributeAddition(`cataclysm:ignitium_elytra_${piece}`, slot, [[damage, 0.2, 'add_multiplied_base'], [armorPierce, 0.1, 'add_value'], [fireDamage, 2, 'add_value'], [currentHP, 0.025, 'add_value']])
+    attributeAddition(`cataclysm:ignitium_elytra_chestplate`, 'chest', [[damage, 0.2, 'add_multiplied_base'], [armorPierce, 0.1, 'add_value'], [fireDamage, 2, 'add_value'], [currentHP, 0.025, 'add_value']])
 
     attributeAddition(`cataclysm:cursium_${piece}`, slot, [[ammoChance, -0.05, 'add_value'], [seeking, 0.15, 'add_value'], [projDamage, 0.1, 'add_value']])
     attributeAddition(`malum:soul_hunter_cloak`, 'head', [[ammoChance, -0.05, 'add_value'], [seeking, 0.1, 'add_value'], [projDamage, 0.075, 'add_value']])

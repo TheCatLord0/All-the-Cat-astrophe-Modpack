@@ -1,0 +1,413 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "id": "cataclysm:gauntlet_of_bulwark|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:gauntlet_of_bulwark"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 16.0
+      },
+      "was": {
+        "cataclysm:gauntlet_of_bulwark": 11.0
+      }
+    },
+    {
+      "id": "cataclysm:gauntlet_of_guard|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:gauntlet_of_guard"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 16.0
+      },
+      "was": {
+        "cataclysm:gauntlet_of_guard": 11.0
+      }
+    },
+    {
+      "id": "cataclysm:gauntlet_of_maelstrom|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:gauntlet_of_maelstrom"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 16.0
+      },
+      "was": {
+        "cataclysm:gauntlet_of_maelstrom": 11.0
+      }
+    },
+    {
+      "id": "cataclysm:gauntlet_of_bulwark|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:gauntlet_of_bulwark"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 2.4
+      },
+      "was": {
+        "cataclysm:gauntlet_of_bulwark": 1.5999999046325684
+      }
+    },
+    {
+      "id": "cataclysm:gauntlet_of_guard|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:gauntlet_of_guard"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 2.4
+      },
+      "was": {
+        "cataclysm:gauntlet_of_guard": 1.5999999046325684
+      }
+    },
+    {
+      "id": "cataclysm:gauntlet_of_maelstrom|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:gauntlet_of_maelstrom"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 2.4
+      },
+      "was": {
+        "cataclysm:gauntlet_of_maelstrom": 1.5999999046325684
+      }
+    },
+    {
+      "id": "cataclysm:the_incinerator|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:the_incinerator"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 18.0
+      },
+      "was": {
+        "cataclysm:the_incinerator": 14.0
+      }
+    },
+    {
+      "id": "cataclysm:soul_render|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:soul_render"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 20.0
+      },
+      "was": {
+        "cataclysm:soul_render": 15.0
+      }
+    },
+    {
+      "id": "cataclysm:soul_render|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:soul_render"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 1.4
+      },
+      "was": {
+        "cataclysm:soul_render": 1.0499999523162842
+      }
+    },
+    {
+      "id": "cataclysm:astrape|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:astrape"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 18.0
+      },
+      "was": {
+        "cataclysm:astrape": 10.5
+      }
+    },
+    {
+      "id": "cataclysm:astrape|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:astrape"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 1.6
+      },
+      "was": {
+        "cataclysm:astrape": 1.4000000953674316
+      }
+    },
+    {
+      "id": "cataclysm:brontes|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:brontes"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 20.0
+      },
+      "was": {
+        "cataclysm:brontes": 14.0
+      }
+    },
+    {
+      "id": "cataclysm:brontes|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:brontes"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 1.2
+      },
+      "was": {
+        "cataclysm:brontes": 1.0
+      }
+    },
+    {
+      "id": "cataclysm:void_forge|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:void_forge"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 20.0
+      },
+      "was": {
+        "cataclysm:void_forge": 14.0
+      }
+    },
+    {
+      "id": "cataclysm:infernal_forge|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:infernal_forge"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 1.2
+      },
+      "was": {
+        "cataclysm:infernal_forge": 1.0
+      }
+    },
+    {
+      "id": "cataclysm:the_annihilator|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:the_annihilator"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 18.0
+      },
+      "was": {
+        "cataclysm:the_annihilator": 8.5
+      }
+    },
+    {
+      "id": "cataclysm:the_immolator|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:the_immolator"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 18.0
+      },
+      "was": {
+        "cataclysm:the_immolator": 8.5
+      }
+    },
+    {
+      "id": "cataclysm:ancient_spear|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:ancient_spear"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 18.0
+      },
+      "was": {
+        "cataclysm:ancient_spear": 9.5
+      }
+    },
+    {
+      "id": "cataclysm:tidal_claws|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:tidal_claws"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 15.0
+      },
+      "was": {
+        "cataclysm:tidal_claws": 8.0
+      }
+    },
+    {
+      "id": "cataclysm:ceraunus|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "cataclysm:ceraunus"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 30.0
+      },
+      "was": {
+        "cataclysm:ceraunus": 16.0
+      }
+    },
+    {
+      "id": "cataclysm:ceraunus|minecraft:generic.attack_speed",
+      "select": {
+        "items": [
+          "cataclysm:ceraunus"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_speed",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 1.0
+      },
+      "was": {
+        "cataclysm:ceraunus": 0.7000000476837158
+      }
+    },
+    {
+      "id": "block_factorys_bosses:ice_gauntlet|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "block_factorys_bosses:ice_gauntlet"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 10.0
+      },
+      "was": {
+        "block_factorys_bosses:ice_gauntlet": 5.0
+      }
+    },
+    {
+      "id": "block_factorys_bosses:kraken_trident|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "block_factorys_bosses:kraken_trident"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 15.0
+      },
+      "was": {
+        "block_factorys_bosses:kraken_trident": 10.0
+      }
+    },
+    {
+      "id": "block_factorys_bosses:knight_sword|minecraft:generic.attack_damage",
+      "select": {
+        "items": [
+          "block_factorys_bosses:knight_sword"
+        ]
+      },
+      "change": {
+        "attribute": "minecraft:generic.attack_damage",
+        "slot": "mainhand",
+        "op": "set_shown",
+        "value": 20.0
+      },
+      "was": {
+        "block_factorys_bosses:knight_sword": 14.0
+      }
+    }
+  ]
+}

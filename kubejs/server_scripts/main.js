@@ -100,6 +100,37 @@ ServerEvents.recipes(event => {
   event.recipes.create.compacting('create:refined_radiance', ['minecraft:white_dye', 'create:andesite_alloy']).superheated()
   event.recipes.create.compacting('create:shadow_steel', ['minecraft:black_dye', 'create:andesite_alloy']).superheated()
   event.smithing('cats_patreons:blue_reverberation', 'aquamirae:terrible_upgrade_smithing_template', 'irons_spellbooks:decrepit_scythe', 'cataclysm:essence_of_the_storm')
+  {
+    const t = 'create:iron_sheet'
+    event.recipes.create.sequenced_assembly(
+        ['32x irons_artifice:bullet'],
+        t,
+        [
+          event.recipes.create.deploying(t, [t, Ingredient.of('irons_artifice:blackpowder')]),
+          event.recipes.create.cutting(t, t),
+          event.recipes.create.pressing(t, t),
+        ]
+    )
+        .transitionalItem(t)
+        .loops(1)
+  }
+  event.recipes.create.mixing('4x irons_artifice:blackpowder', [Ingredient.of('#c:charcoal'),Ingredient.of('#c:charcoal')])
+  {
+    const t = 'create:copper_sheet'
+    event.recipes.create.sequenced_assembly(
+        ['64x immersiveengineering:bullet_casull'],
+        t,
+        [
+          event.recipes.create.deploying(t, [t, Ingredient.of('minecraft:gunpowder')]),
+          event.recipes.create.pressing(t, t),
+          event.recipes.create.deploying(t, [t, Ingredient.of('create:copper_sheet')]),
+          event.recipes.create.cutting(t, t),
+          event.recipes.create.pressing(t, t),
+        ]
+    )
+        .transitionalItem(t)
+        .loops(4)
+  }
 })
 // Entity Tag
 ServerEvents.tags("entity_type", (event) => {
