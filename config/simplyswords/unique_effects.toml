@@ -434,11 +434,11 @@ spellScalingHeal = 1.38
 
 [shadowsting]
 chance = 40
-cooldown = 200
+cooldown = 400
 duration = 100
 strikeInterval = 8
 strikeRadius = 10
-damageScaling = 1.0
+damageScaling = 0.4
 spellScaling = 3.0202
 
 [stormbringer]

@@ -21,7 +21,9 @@ abilityIgnoredEntities = [
 ]
 enableUniqueWeaponAwakening = true
 enableUniqueGemSockets = true
-additionalGemSocketItems = [  ]
+additionalGemSocketItems = [
+    "#minecraft:swords"
+]
 enableTooltipInfoButtons = true
 tooltipInfoButtonsRequireInventoryScreen = true
 containedRemnantTransformFrequency = 18000

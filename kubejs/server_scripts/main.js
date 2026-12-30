@@ -28,7 +28,9 @@ let bannedItems = [
   'immersiveengineering:toolbox',
   'spectrum:cotton_cloud_boots',
   'mekanism:upgrade_anchor',
-  'eidolon_repraised:angels_sight'
+  'eidolon_repraised:angels_sight',
+  'simplyswords:wickpiercer',
+  'simplyswords:waxweaver'
 ]
 
 PlayerEvents.inventoryChanged(event => {
@@ -78,14 +80,6 @@ ServerEvents.recipes(event => {
   removedID.forEach(removedID => {
     event.remove({ id: removedID })
   })
-})
-// Item Tags
-ServerEvents.tags('item', event => {
-})
-// Item Tags
-ServerEvents.tags('block', event => {
-  event.add('ars_nouveau:gravity_blacklist',
-    ['ae2:flawless_budding_quartz'])
 })
 ServerEvents.recipes(event => {
   // Replacement recipes!
@@ -200,14 +194,27 @@ ServerEvents.tags("item", (event) => {
   event.remove("curios:waist", "cataclysm:belt_of_beginner")
   event.add("curios:belt", "cataclysm:belt_of_monstrosity")
   event.remove("curios:waist", "cataclysm:belt_of_monstrosity")
+  // Curios swapping
+  event.add('curios:back', 'cat_weaponry:stompeez')
+  event.remove('curios:belt', 'cat_weaponry:stompeez')
+  // Extra tags
+  event.add('malum:scythe', [/scythe/, 'irons_spellbooks:hellrazor', 'cats_patreons:blue_reverberation'])
+  event.add('irons_spellbooks:upgrade_whitelist', '#minecraft:swords')
+  event.add('irons_spellbooks:imbue_whitelist', '#minecraft:swords')
+  event.add('irons_spellbooks:imbue_whitelist', '#minecraft:swords')
 })
 // Damage Tags
 ServerEvents.tags("item", (event) => {
   event.add("thecatlord:soul", "irons_artifice:soul")
 })
+// Block Tags
+ServerEvents.tags('block', event => {
+  event.add('ars_nouveau:gravity_blacklist',
+      ['ae2:flawless_budding_quartz'])
+})
 
 // Tyros Buff
-const TYROS_FLAMEBEARERS = ['irons_spellbooks:ancient_knight', 'irons_spellbooks:ancient_knight', 'irons_spellbooks:ancient_knight', 'irons_spellbooks:ancient_knight']
+const TYROS_FLAMEBEARERS = ['irons_spellbooks:citadel_keeper', 'irons_spellbooks:citadel_keeper', 'irons_spellbooks:citadel_keeper', 'irons_spellbooks:citadel_keeper']
 EntityEvents.spawned(event => {
   let entity = event.entity
   const x = entity.x + (Math.random() * 4 - 2)
@@ -231,7 +238,7 @@ NativeEvents.onEvent(LivingDamagePre, event => {
   if (damageTypeKey.isEmpty()) return
   let damageTypeId = damageTypeKey.get().location().toString()
   if (damageTypeId === 'minecraft:generic_kill') return
-  if (entity.getType().toString() == 'irons_spellbooks:fire_boss' && health <= maxHealth * 0.5) {
+  if (entity.getType().toString() === 'irons_spellbooks:fire_boss' && health <= maxHealth * 0.5) {
     let entities = entity.level.getEntities(null, entity.boundingBoxForCulling.inflate(32))
     if (entities.some(e => e.isAlive() && TYROS_FLAMEBEARERS.includes(e.type.toString()))) {
       event.setNewDamage(0)
