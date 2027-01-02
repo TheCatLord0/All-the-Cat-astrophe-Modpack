@@ -12,7 +12,7 @@
         "upswing": 0.5,
         "animation": "bettercombat:two_handed_slash_horizontal_right",
         "swing_sound": {
-          "id": "thecatlord:mimicry_swing"
+          "id": "bettercombat:claymore_swing"
         }
       },
       {
@@ -22,7 +22,7 @@
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_uppercut_right",
         "swing_sound": {
-          "id": "thecatlord:mimicry_uppercut"
+          "id": "bettercombat:claymore_swing"
         }
       },
       {
@@ -32,7 +32,7 @@
         "upswing": 0.5,
         "animation": "bettercombat:two_handed_slam",
         "swing_sound": {
-          "id": "thecatlord:mimicry_slam",
+          "id": "bettercombat:claymore_slam",
           "randomness": 0
         }
       }

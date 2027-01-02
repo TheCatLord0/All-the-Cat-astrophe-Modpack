@@ -248,3 +248,13 @@ NativeEvents.onEvent(LivingDamagePre, event => {
     }
   }
 })
+// Reload Better Combat
+ServerEvents.commandRegistry(event => {
+  event.register(event.commands.literal('reloadcombat')
+      .requires(source => source.hasPermission(2))
+      .executes(ctx => {
+        Java.loadClass('net.bettercombat.BetterCombatMod')
+            .loadWeaponAttributes(ctx.source.server)
+        return 1
+      }))
+})

@@ -56,6 +56,8 @@ edit it. 3. Relaunch. (Files in `examples/` are reference-only and are NOT loade
 On the bank around water, bounded by your **bank scenery** setting (`bankFeatures`): 0 = nowhere,
 1 = this mod's streams, 2 = also its lakes, 3 = every water edge. Each listed feature is run AT the
 chosen column, on sturdy ground, exactly as written -- trees and big features included (you chose them).
+With `craftedBankBlocks=false`, a `bank_template` piece is placed without its stairs, walls, fences
+and buttons, and sandstone takes the place of end stone bricks. Slabs stay.
 
 A definition on a style's ring follows THAT ring: `bank`, `top_bank` and extra rings plant on the dry
 land beside the water; `bed` plants on the submerged floor (water above it -- sea grass, kelp, coral);

@@ -65,7 +65,7 @@ config/iris.properties
 debug/
 particular_cache/
 fancymenu_data/
-cache/
+*cache*/
 etched-sounds/
 etched-sounds/cache.json
 ldlib2/

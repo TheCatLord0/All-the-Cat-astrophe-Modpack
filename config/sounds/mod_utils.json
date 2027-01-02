@@ -1,4 +1,6 @@
 {
+	"profile": "",
+	"promptForProfile": true,
 	"hideSoundsButtonInSoundMenu": false,
 	"globalVolume": 1.0
 }
